@@ -40,7 +40,7 @@
 
 ```shell
 git lfs install
-git clone https://github.com/fly1207576476/cyclone-iv-tft-projects.git
+git clone https://github.com/FlyFPGALogic/cyclone-iv-tft-projects.git
 cd cyclone-iv-tft-projects
 git lfs ls-files
 ```
