@@ -1,0 +1,11 @@
+quartus_prj/db/
+quartus_prj/incremental_db/
+quartus_prj/*.qws
+quartus_prj/*.log
+quartus_prj/output_files/*
+!quartus_prj/output_files/*.sof
+!quartus_prj/output_files/*.jic
+!quartus_prj/output_files/*.summary
+sim/run/
+sim/*.log
+__pycache__/

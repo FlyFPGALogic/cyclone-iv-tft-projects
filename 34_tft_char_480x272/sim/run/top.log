@@ -1,0 +1,31 @@
+# ** Note: (vsim-220) 'D:/quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -batch -t 1ps -l top.log -L altera_mf_ver -L altera_ver -L cycloneive_ver work.tb_tft_char -do "run -all; quit -f" 
+# Start time: 09:56:52 on Dec 16,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) 'D:/quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.tb_tft_char(fast)
+# 
+# run -all
+#  Note : Cyclone IV E PLL was reset
+# Time: 0  Instance: tb_tft_char.tft_char_inst.clk_gen_inst.altpll_component.cycloneiii_pll.pll3
+#  Note : Cyclone IV E PLL locked to incoming clock
+# Time: 280000  Instance: tb_tft_char.tft_char_inst.clk_gen_inst.altpll_component.cycloneiii_pll.pll3
+# PASS top PLL lock, backlight, five active lines
+# ** Note: $finish    : ../tb_tft_char.v(72)
+#    Time: 992144444 ps  Iteration: 3  Instance: /tb_tft_char
+# End time: 09:57:32 on Dec 16,2026, Elapsed time: 0:00:40
+# Errors: 0, Warnings: 0

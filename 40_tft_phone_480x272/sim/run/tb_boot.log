@@ -1,0 +1,143 @@
+# ** Note: (vsim-220) 'D:/quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -batch -t 1ps -l tb_boot.log -L altera_mf_ver -L altera_ver -L cycloneive_ver work.tb_phone "+BOOT_ONLY" -do "onerror {quit -code 1}; run -all; quit -f" 
+# Start time: 11:04:10 on Dec 17,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Note: (vopt-220) 'D:/quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2685) [TFMPC] - Too few port connections for 'ram'.  Expected 23, found 21.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:\Users\12076\Desktop\test\40_tft_phone_480x272\rtl\display.sv(91): (vopt-2718) [TFMPC] - Missing connection for port 'q_a'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=66.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.tb_phone(fast)
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES(fast)
+# 
+# onerror {quit -code 1}
+# run -all
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[0].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[1].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[2].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[3].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[4].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[5].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[6].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[7].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[8].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[9].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[10].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[11].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[12].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[13].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[14].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[15].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[16].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[17].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[18].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[19].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[20].ram.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: tb_phone.dut.movie.screen.banks[21].ram.m_default.altsyncram_inst
+# PASS standby frame      130560 active pixels
+# PASS home frame      130560 active pixels
+# PASS standby, ignore multitouch, held wake, release without launch
+# ** Note: $finish    : C:/Users/12076/Desktop/test/40_tft_phone_480x272/sim/tb_phone.sv(61)
+#    Time: 83417667336 ps  Iteration: 1  Instance: /tb_phone
+# End time: 11:06:32 on Dec 17,2026, Elapsed time: 0:02:22
+# Errors: 0, Warnings: 66

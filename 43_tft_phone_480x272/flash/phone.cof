@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="US-ASCII" standalone="yes"?>
+<cof>
+<version>10</version>
+  <eprom_name>EPCS16</eprom_name>
+  <flash_loader_device>EP4CE10</flash_loader_device>
+  <output_filename>phone_epcs16.jic</output_filename>
+  <n_pages>3</n_pages>
+  <width>1</width>
+  <mode>7</mode>
+  <sof_data>
+    <user_name>Page_0</user_name>
+    <page_flags>2</page_flags>
+    <start_address>0</start_address>
+    <bit0>
+<sof_filename>../quartus_prj/output_files/phone.sof</sof_filename>
+</bit0>
+  </sof_data>
+  <sof_data>
+    <user_name>Page_1</user_name>
+    <page_flags>2</page_flags>
+    <start_address>80000</start_address>
+    <bit0>
+<sof_filename>../bird/quartus_prj/output_files/flying_bird.sof</sof_filename>
+</bit0>
+  </sof_data>
+  <sof_data>
+    <user_name>Page_2</user_name>
+    <page_flags>2</page_flags>
+    <start_address>180000</start_address>
+    <bit0>
+<sof_filename>../tank/quartus_prj/output_files/neon_tank.sof</sof_filename>
+</bit0>
+  </sof_data>
+  <hex_block>
+    <hex_filename>clock.hex</hex_filename>
+    <hex_addressing>0</hex_addressing>
+    <hex_offset>1048576</hex_offset>
+    <hex_little_endian>0</hex_little_endian>
+  </hex_block>
+  <map_file>1</map_file>
+</cof>
+
+
+

@@ -1,0 +1,34 @@
+# ** Note: (vsim-220) 'D:/quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -batch -t 1ps -l tb_fallback.log -L altera_mf_ver -L altera_ver -L cycloneive_ver work.tb_fallback -do "run -all; quit -f" 
+# Start time: 20:35:09 on Dec 16,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) 'D:/quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# ** Warning: ../tb_fallback.sv(8): (vopt-2685) [TFMPC] - Too few port connections for 'dut'.  Expected 25, found 21.
+# ** Warning: ../tb_fallback.sv(8): (vopt-2718) [TFMPC] - Missing connection for port 'level_hint'.
+# ** Warning: ../tb_fallback.sv(8): (vopt-2718) [TFMPC] - Missing connection for port 'brightness'.
+# ** Warning: ../tb_fallback.sv(8): (vopt-2718) [TFMPC] - Missing connection for port 'scenery'.
+# ** Warning: ../tb_fallback.sv(8): (vopt-2718) [TFMPC] - Missing connection for port 'theme'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=5.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.tb_fallback(fast)
+# 
+# run -all
+# PASS no RTC, first second exactly 9000000 pixel clocks
+# ** Note: $finish    : ../tb_fallback.sv(22)
+#    Time: 90000050 ns  Iteration: 1  Instance: /tb_fallback
+# End time: 20:35:22 on Dec 16,2026, Elapsed time: 0:00:13
+# Errors: 0, Warnings: 5

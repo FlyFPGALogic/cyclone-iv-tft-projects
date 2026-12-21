@@ -1,0 +1,10 @@
+7 0.0 0.0 1 1
+0 0.53 2.106 3 0
+3 2.359 64.806 110 0
+7 65.595 66.116 1 1
+0 66.369 67.946 3 0
+3 68.214 70.069 3 0
+7 70.588 80.267 10 1
+PASS video active for 32.62s, paused to standby within 30.62s of last changing frame
+PASS timeout 2 matching stable frames
+PASS reset 26 matching stable frames

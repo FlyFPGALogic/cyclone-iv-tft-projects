@@ -1,0 +1,16 @@
+Fitter Status : Successful - Wed Dec 16 10:58:38 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : sd_bridge
+Top-level Entity Name : sd_bridge
+Family : Cyclone IV E
+Device : EP4CE10F17C8
+Timing Models : Final
+Total logic elements : 1,553 / 10,320 ( 15 % )
+    Total combinational functions : 1,310 / 10,320 ( 13 % )
+    Dedicated logic registers : 827 / 10,320 ( 8 % )
+Total registers : 827
+Total pins : 7 / 180 ( 4 % )
+Total virtual pins : 0
+Total memory bits : 360,448 / 423,936 ( 85 % )
+Embedded Multiplier 9-bit elements : 0 / 46 ( 0 % )
+Total PLLs : 0 / 2 ( 0 % )

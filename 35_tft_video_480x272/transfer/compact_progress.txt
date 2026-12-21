@@ -1,0 +1,16 @@
+16/42025 sectors  0.04%  0.0s  0.244 MiB/s
+3160/42025 sectors  7.52%  10.0s  0.154 MiB/s
+6296/42025 sectors  14.98%  20.0s  0.153 MiB/s
+9344/42025 sectors  22.23%  30.0s  0.152 MiB/s
+12336/42025 sectors  29.35%  40.1s  0.150 MiB/s
+15408/42025 sectors  36.66%  50.1s  0.150 MiB/s
+18488/42025 sectors  43.99%  60.1s  0.150 MiB/s
+21528/42025 sectors  51.23%  70.1s  0.150 MiB/s
+24616/42025 sectors  58.57%  80.1s  0.150 MiB/s
+27696/42025 sectors  65.90%  90.1s  0.150 MiB/s
+30776/42025 sectors  73.23%  100.2s  0.150 MiB/s
+33864/42025 sectors  80.58%  110.2s  0.150 MiB/s
+36976/42025 sectors  87.99%  120.2s  0.150 MiB/s
+40056/42025 sectors  95.31%  130.3s  0.150 MiB/s
+42025/42025 sectors  100.00%  136.8s  0.150 MiB/s
+COMPLETE 9a1e158509d814755808dd692de4c38f6a9267bd62a4633f50c18f53acf37508

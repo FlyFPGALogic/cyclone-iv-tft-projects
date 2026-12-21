@@ -1,0 +1,2 @@
+35_tft_video_480x272/sdcard/VIDEO.BIN filter=lfs diff=lfs merge=lfs -text
+35_tft_video_480x272/tools/vendor/imageio_ffmpeg/binaries/*.exe filter=lfs diff=lfs merge=lfs -text

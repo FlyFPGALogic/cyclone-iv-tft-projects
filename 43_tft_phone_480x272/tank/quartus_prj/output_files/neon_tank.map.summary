@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Thu Dec 17 21:00:04 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : neon_tank
+Top-level Entity Name : neon_tank
+Family : Cyclone IV E
+Total logic elements : 2,129
+    Total combinational functions : 1,803
+    Dedicated logic registers : 723
+Total registers : 723
+Total pins : 30
+Total virtual pins : 0
+Total memory bits : 360,448
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 1

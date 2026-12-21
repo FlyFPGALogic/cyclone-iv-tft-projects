@@ -1,0 +1,1062 @@
+Analysis & Synthesis report for sd_bridge
+Wed Dec 16 10:58:33 2026
+Quartus Prime Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. Analysis & Synthesis RAM Summary
+  9. Analysis & Synthesis IP Cores Summary
+ 10. State Machine - |sd_bridge|state
+ 11. State Machine - |sd_bridge|sd_transport:card|state
+ 12. Registers Removed During Synthesis
+ 13. Removed Registers Triggering Further Register Optimizations
+ 14. General Register Statistics
+ 15. Inverted Register Statistics
+ 16. Registers Packed Into Inferred Megafunctions
+ 17. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 18. Source assignments for altsyncram:result_mem_rtl_0|altsyncram_i6d1:auto_generated
+ 19. Source assignments for altsyncram:packed_mem_rtl_0|altsyncram_m6d1:auto_generated
+ 20. Source assignments for altsyncram:staging_rtl_0|altsyncram_07h1:auto_generated
+ 21. Parameter Settings for User Entity Instance: sld_virtual_jtag:vj
+ 22. Parameter Settings for User Entity Instance: sd_transport:card
+ 23. Parameter Settings for Inferred Entity Instance: altsyncram:result_mem_rtl_0
+ 24. Parameter Settings for Inferred Entity Instance: altsyncram:packed_mem_rtl_0
+ 25. Parameter Settings for Inferred Entity Instance: altsyncram:staging_rtl_0
+ 26. altsyncram Parameter Settings by Entity Instance
+ 27. Port Connectivity Checks: "sld_virtual_jtag:vj"
+ 28. Virtual JTAG Settings
+ 29. Post-Synthesis Netlist Statistics for Top Partition
+ 30. Elapsed Time Per Partition
+ 31. Analysis & Synthesis Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++--------------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                         ;
++------------------------------------+-------------------------------------------------+
+; Analysis & Synthesis Status        ; Successful - Wed Dec 16 10:58:33 2026           ;
+; Quartus Prime Version              ; 25.1std.0 Build 1129 10/21/2025 SC Lite Edition ;
+; Revision Name                      ; sd_bridge                                       ;
+; Top-level Entity Name              ; sd_bridge                                       ;
+; Family                             ; Cyclone IV E                                    ;
+; Total logic elements               ; 1,639                                           ;
+;     Total combinational functions  ; 1,309                                           ;
+;     Dedicated logic registers      ; 827                                             ;
+; Total registers                    ; 827                                             ;
+; Total pins                         ; 7                                               ;
+; Total virtual pins                 ; 0                                               ;
+; Total memory bits                  ; 360,448                                         ;
+; Embedded Multiplier 9-bit elements ; 0                                               ;
+; Total PLLs                         ; 0                                               ;
++------------------------------------+-------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                              ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                           ; Setting            ; Default Value      ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                           ; EP4CE10F17C8       ;                    ;
+; Top-level entity name                                            ; sd_bridge          ; sd_bridge          ;
+; Family name                                                      ; Cyclone IV E       ; Cyclone V          ;
+; Maximum processors allowed for parallel compilation              ; 4                  ;                    ;
+; Use smart compilation                                            ; Off                ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                 ; On                 ;
+; Enable compact report table                                      ; Off                ; Off                ;
+; Restructure Multiplexers                                         ; Auto               ; Auto               ;
+; Create Debugging Nodes for IP Cores                              ; Off                ; Off                ;
+; Preserve fewer node names                                        ; On                 ; On                 ;
+; Intel FPGA IP Evaluation Mode                                    ; Enable             ; Enable             ;
+; Verilog Version                                                  ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                     ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                         ; Auto               ; Auto               ;
+; Safe State Machine                                               ; Off                ; Off                ;
+; Extract Verilog State Machines                                   ; On                 ; On                 ;
+; Extract VHDL State Machines                                      ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                       ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                   ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                          ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                        ; On                 ; On                 ;
+; Parallel Synthesis                                               ; On                 ; On                 ;
+; DSP Block Balancing                                              ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                               ; On                 ; On                 ;
+; Power-Up Don't Care                                              ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                     ; Off                ; Off                ;
+; Remove Duplicate Registers                                       ; On                 ; On                 ;
+; Ignore CARRY Buffers                                             ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                           ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                            ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                        ; Off                ; Off                ;
+; Ignore LCELL Buffers                                             ; Off                ; Off                ;
+; Ignore SOFT Buffers                                              ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                   ; Off                ; Off                ;
+; Optimization Technique                                           ; Balanced           ; Balanced           ;
+; Carry Chain Length                                               ; 70                 ; 70                 ;
+; Auto Carry Chains                                                ; On                 ; On                 ;
+; Auto Open-Drain Pins                                             ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                            ; Off                ; Off                ;
+; Auto ROM Replacement                                             ; On                 ; On                 ;
+; Auto RAM Replacement                                             ; On                 ; On                 ;
+; Auto DSP Block Replacement                                       ; On                 ; On                 ;
+; Auto Shift Register Replacement                                  ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                  ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                    ; On                 ; On                 ;
+; Strict RAM Replacement                                           ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                           ; Off                ; Off                ;
+; Auto RAM Block Balancing                                         ; On                 ; On                 ;
+; Auto RAM to Logic Cell Conversion                                ; Off                ; Off                ;
+; Auto Resource Sharing                                            ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                    ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing              ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                ; Off                ; Off                ;
+; Timing-Driven Synthesis                                          ; On                 ; On                 ;
+; Report Parameter Settings                                        ; On                 ; On                 ;
+; Report Source Assignments                                        ; On                 ; On                 ;
+; Report Connectivity Checks                                       ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                               ; Off                ; Off                ;
+; Synchronization Register Chain Length                            ; 2                  ; 2                  ;
+; Power Optimization During Synthesis                              ; Normal compilation ; Normal compilation ;
+; HDL message level                                                ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                  ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report         ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report               ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report        ; 100                ; 100                ;
+; Clock MUX Protection                                             ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                      ; Off                ; Off                ;
+; Block Design Naming                                              ; Auto               ; Auto               ;
+; SDC constraint protection                                        ; Off                ; Off                ;
+; Synthesis Effort                                                 ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                             ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                               ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                      ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                           ; On                 ; On                 ;
++------------------------------------------------------------------+--------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 10          ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 4           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.0%      ;
+;     Processor 3            ;   0.0%      ;
+;     Processor 4            ;   0.0%      ;
++----------------------------+-------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                                                                                                                           ;
++--------------------------------------------------------------------+-----------------+----------------------------------------------+------------------------------------------------------------------------------------------------------------------------------+-------------+
+; File Name with User-Entered Path                                   ; Used in Netlist ; File Type                                    ; File Name with Absolute Path                                                                                                 ; Library     ;
++--------------------------------------------------------------------+-----------------+----------------------------------------------+------------------------------------------------------------------------------------------------------------------------------+-------------+
+; sd_bridge.sv                                                       ; yes             ; User SystemVerilog HDL File                  ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_bridge.sv                                                       ;             ;
+; sd_transport.sv                                                    ; yes             ; User SystemVerilog HDL File                  ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_transport.sv                                                    ;             ;
+; sld_virtual_jtag.v                                                 ; yes             ; Megafunction                                 ; d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag.v                                                                ;             ;
+; sld_virtual_jtag_basic.v                                           ; yes             ; Megafunction                                 ; d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag_basic.v                                                          ;             ;
+; sld_jtag_endpoint_adapter.vhd                                      ; yes             ; Encrypted Megafunction                       ; d:/quartus/quartus/libraries/megafunctions/sld_jtag_endpoint_adapter.vhd                                                     ;             ;
+; sld_jtag_endpoint_adapter_impl.sv                                  ; yes             ; Encrypted Megafunction                       ; d:/quartus/quartus/libraries/megafunctions/sld_jtag_endpoint_adapter_impl.sv                                                 ;             ;
+; sld_hub.vhd                                                        ; yes             ; Encrypted Megafunction                       ; d:/quartus/quartus/libraries/megafunctions/sld_hub.vhd                                                                       ; altera_sld  ;
+; db/ip/sld0a4788a4/alt_sld_fab.v                                    ; yes             ; Encrypted Auto-Found Verilog HDL File        ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/alt_sld_fab.v                                    ; alt_sld_fab ;
+; db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab.v             ; yes             ; Encrypted Auto-Found Verilog HDL File        ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab.v             ; alt_sld_fab ;
+; db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_ident.sv      ; yes             ; Auto-Found SystemVerilog HDL File            ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_ident.sv      ; alt_sld_fab ;
+; db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_presplit.sv   ; yes             ; Encrypted Auto-Found SystemVerilog HDL File  ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_presplit.sv   ; alt_sld_fab ;
+; db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd ; yes             ; Encrypted Auto-Found VHDL File               ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd ; alt_sld_fab ;
+; db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_splitter.sv   ; yes             ; Encrypted Auto-Found SystemVerilog HDL File  ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_splitter.sv   ; alt_sld_fab ;
+; sld_jtag_hub.vhd                                                   ; yes             ; Encrypted Megafunction                       ; d:/quartus/quartus/libraries/megafunctions/sld_jtag_hub.vhd                                                                  ;             ;
+; sld_rom_sr.vhd                                                     ; yes             ; Encrypted Megafunction                       ; d:/quartus/quartus/libraries/megafunctions/sld_rom_sr.vhd                                                                    ;             ;
+; altsyncram.tdf                                                     ; yes             ; Megafunction                                 ; d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf                                                                    ;             ;
+; stratix_ram_block.inc                                              ; yes             ; Megafunction                                 ; d:/quartus/quartus/libraries/megafunctions/stratix_ram_block.inc                                                             ;             ;
+; lpm_mux.inc                                                        ; yes             ; Megafunction                                 ; d:/quartus/quartus/libraries/megafunctions/lpm_mux.inc                                                                       ;             ;
+; lpm_decode.inc                                                     ; yes             ; Megafunction                                 ; d:/quartus/quartus/libraries/megafunctions/lpm_decode.inc                                                                    ;             ;
+; aglobal251.inc                                                     ; yes             ; Megafunction                                 ; d:/quartus/quartus/libraries/megafunctions/aglobal251.inc                                                                    ;             ;
+; a_rdenreg.inc                                                      ; yes             ; Megafunction                                 ; d:/quartus/quartus/libraries/megafunctions/a_rdenreg.inc                                                                     ;             ;
+; altrom.inc                                                         ; yes             ; Megafunction                                 ; d:/quartus/quartus/libraries/megafunctions/altrom.inc                                                                        ;             ;
+; altram.inc                                                         ; yes             ; Megafunction                                 ; d:/quartus/quartus/libraries/megafunctions/altram.inc                                                                        ;             ;
+; altdpram.inc                                                       ; yes             ; Megafunction                                 ; d:/quartus/quartus/libraries/megafunctions/altdpram.inc                                                                      ;             ;
+; db/altsyncram_i6d1.tdf                                             ; yes             ; Auto-Generated Megafunction                  ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/altsyncram_i6d1.tdf                                             ;             ;
+; db/altsyncram_m6d1.tdf                                             ; yes             ; Auto-Generated Megafunction                  ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/altsyncram_m6d1.tdf                                             ;             ;
+; db/altsyncram_07h1.tdf                                             ; yes             ; Auto-Generated Megafunction                  ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/altsyncram_07h1.tdf                                             ;             ;
+; db/decode_msa.tdf                                                  ; yes             ; Auto-Generated Megafunction                  ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/decode_msa.tdf                                                  ;             ;
+; db/mux_6nb.tdf                                                     ; yes             ; Auto-Generated Megafunction                  ; C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/mux_6nb.tdf                                                     ;             ;
++--------------------------------------------------------------------+-----------------+----------------------------------------------+------------------------------------------------------------------------------------------------------------------------------+-------------+
+
+
++------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary                            ;
++---------------------------------------------+--------------------------+
+; Resource                                    ; Usage                    ;
++---------------------------------------------+--------------------------+
+; Estimated Total logic elements              ; 1,639                    ;
+;                                             ;                          ;
+; Total combinational functions               ; 1309                     ;
+; Logic element usage by number of LUT inputs ;                          ;
+;     -- 4 input functions                    ; 797                      ;
+;     -- 3 input functions                    ; 212                      ;
+;     -- <=2 input functions                  ; 300                      ;
+;                                             ;                          ;
+; Logic elements by mode                      ;                          ;
+;     -- normal mode                          ; 1154                     ;
+;     -- arithmetic mode                      ; 155                      ;
+;                                             ;                          ;
+; Total registers                             ; 827                      ;
+;     -- Dedicated logic registers            ; 827                      ;
+;     -- I/O registers                        ; 0                        ;
+;                                             ;                          ;
+; I/O pins                                    ; 7                        ;
+; Total memory bits                           ; 360448                   ;
+;                                             ;                          ;
+; Embedded Multiplier 9-bit elements          ; 0                        ;
+;                                             ;                          ;
+; Maximum fan-out node                        ; altera_internal_jtag~TDO ;
+; Maximum fan-out                             ; 460                      ;
+; Total fan-out                               ; 8650                     ;
+; Average fan-out                             ; 3.92                     ;
++---------------------------------------------+--------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ;
++-----------------------------------------------------------------------------------------------------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------+--------------+
+; Compilation Hierarchy Node                                                                                                              ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                                                                                                                                                                                                                                                                                   ; Entity Name                       ; Library Name ;
++-----------------------------------------------------------------------------------------------------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------+--------------+
+; |sd_bridge                                                                                                                              ; 1309 (628)          ; 827 (599)                 ; 360448      ; 0            ; 0       ; 0         ; 7    ; 0            ; |sd_bridge                                                                                                                                                                                                                                                                                                                                            ; sd_bridge                         ; work         ;
+;    |altsyncram:packed_mem_rtl_0|                                                                                                        ; 0 (0)               ; 0 (0)                     ; 65536       ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|altsyncram:packed_mem_rtl_0                                                                                                                                                                                                                                                                                                                ; altsyncram                        ; work         ;
+;       |altsyncram_m6d1:auto_generated|                                                                                                  ; 0 (0)               ; 0 (0)                     ; 65536       ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|altsyncram:packed_mem_rtl_0|altsyncram_m6d1:auto_generated                                                                                                                                                                                                                                                                                 ; altsyncram_m6d1                   ; work         ;
+;    |altsyncram:result_mem_rtl_0|                                                                                                        ; 0 (0)               ; 0 (0)                     ; 32768       ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|altsyncram:result_mem_rtl_0                                                                                                                                                                                                                                                                                                                ; altsyncram                        ; work         ;
+;       |altsyncram_i6d1:auto_generated|                                                                                                  ; 0 (0)               ; 0 (0)                     ; 32768       ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|altsyncram:result_mem_rtl_0|altsyncram_i6d1:auto_generated                                                                                                                                                                                                                                                                                 ; altsyncram_i6d1                   ; work         ;
+;    |altsyncram:staging_rtl_0|                                                                                                           ; 20 (0)              ; 2 (0)                     ; 262144      ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|altsyncram:staging_rtl_0                                                                                                                                                                                                                                                                                                                   ; altsyncram                        ; work         ;
+;       |altsyncram_07h1:auto_generated|                                                                                                  ; 20 (0)              ; 2 (2)                     ; 262144      ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|altsyncram:staging_rtl_0|altsyncram_07h1:auto_generated                                                                                                                                                                                                                                                                                    ; altsyncram_07h1                   ; work         ;
+;          |decode_msa:decode2|                                                                                                           ; 4 (4)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|altsyncram:staging_rtl_0|altsyncram_07h1:auto_generated|decode_msa:decode2                                                                                                                                                                                                                                                                 ; decode_msa                        ; work         ;
+;          |mux_6nb:mux3|                                                                                                                 ; 16 (16)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|altsyncram:staging_rtl_0|altsyncram_07h1:auto_generated|mux_6nb:mux3                                                                                                                                                                                                                                                                       ; mux_6nb                           ; work         ;
+;    |sd_transport:card|                                                                                                                  ; 532 (532)           ; 149 (149)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|sd_transport:card                                                                                                                                                                                                                                                                                                                          ; sd_transport                      ; work         ;
+;    |sld_hub:auto_hub|                                                                                                                   ; 128 (1)             ; 77 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|sld_hub:auto_hub                                                                                                                                                                                                                                                                                                                           ; sld_hub                           ; altera_sld   ;
+;       |alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric| ; 127 (0)             ; 77 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric                                                                                                                                                                                           ; alt_sld_fab_with_jtag_input       ; altera_sld   ;
+;          |alt_sld_fab:instrumentation_fabric|                                                                                           ; 127 (0)             ; 77 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric                                                                                                                                                        ; alt_sld_fab                       ; alt_sld_fab  ;
+;             |alt_sld_fab_alt_sld_fab:alt_sld_fab|                                                                                       ; 127 (1)             ; 77 (5)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab                                                                                                                    ; alt_sld_fab_alt_sld_fab           ; alt_sld_fab  ;
+;                |alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|                                                                            ; 126 (0)             ; 72 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric                                                                        ; alt_sld_fab_alt_sld_fab_sldfabric ; alt_sld_fab  ;
+;                   |sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|                                                                        ; 126 (89)            ; 72 (44)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub                           ; sld_jtag_hub                      ; work         ;
+;                      |sld_rom_sr:hub_info_reg|                                                                                          ; 19 (19)             ; 9 (9)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|sld_rom_sr:hub_info_reg   ; sld_rom_sr                        ; work         ;
+;                      |sld_shadow_jsm:shadow_jsm|                                                                                        ; 18 (18)             ; 19 (19)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|sld_shadow_jsm:shadow_jsm ; sld_shadow_jsm                    ; altera_sld   ;
+;    |sld_virtual_jtag:vj|                                                                                                                ; 1 (0)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|sld_virtual_jtag:vj                                                                                                                                                                                                                                                                                                                        ; sld_virtual_jtag                  ; work         ;
+;       |sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|                                                                              ; 1 (1)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |sd_bridge|sld_virtual_jtag:vj|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst                                                                                                                                                                                                                                                                     ; sld_virtual_jtag_basic            ; work         ;
++-----------------------------------------------------------------------------------------------------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis RAM Summary                                                                                                                                            ;
++-----------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+--------+------+
+; Name                                                                  ; Type ; Mode             ; Port A Depth ; Port A Width ; Port B Depth ; Port B Width ; Size   ; MIF  ;
++-----------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+--------+------+
+; altsyncram:packed_mem_rtl_0|altsyncram_m6d1:auto_generated|ALTSYNCRAM ; AUTO ; Simple Dual Port ; 8192         ; 8            ; 8192         ; 8            ; 65536  ; None ;
+; altsyncram:result_mem_rtl_0|altsyncram_i6d1:auto_generated|ALTSYNCRAM ; AUTO ; Simple Dual Port ; 4096         ; 8            ; 4096         ; 8            ; 32768  ; None ;
+; altsyncram:staging_rtl_0|altsyncram_07h1:auto_generated|ALTSYNCRAM    ; AUTO ; Simple Dual Port ; 32768        ; 8            ; 32768        ; 8            ; 262144 ; None ;
++-----------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+--------+------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis IP Cores Summary                                                                                                                                                                                                                                                                                                                            ;
++--------+--------------+---------+--------------+--------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
+; Vendor ; IP Core Name ; Version ; Release Date ; License Type ; Entity Instance                                                                                                                                                                                                                                                                ; IP Include File ;
++--------+--------------+---------+--------------+--------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
+; Altera ; Signal Tap   ; N/A     ; N/A          ; Licensed     ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric                                                                                 ;                 ;
+; Altera ; Signal Tap   ; N/A     ; N/A          ; Licensed     ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab                                             ;                 ;
+; Altera ; Signal Tap   ; N/A     ; N/A          ; Licensed     ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_presplit:presplit   ;                 ;
+; Altera ; Signal Tap   ; N/A     ; N/A          ; Licensed     ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric ;                 ;
+; Altera ; Signal Tap   ; N/A     ; N/A          ; Licensed     ; |sd_bridge|sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_splitter:splitter   ;                 ;
++--------+--------------+---------+--------------+--------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
+
+
+Encoding Type:  One-Hot
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; State Machine - |sd_bridge|state                                                                                                                                                                                                           ;
++--------------------+-----------------+--------------------+--------------+------------------+----------------+------------------+---------------+-------------+-----------+-------------+-----------------+-------------------+------------+
+; Name               ; state.RUN_FETCH ; state.NEXT_LITERAL ; state.FINISH ; state.WRITE_WAIT ; state.VALIDATE ; state.REPEAT_VAL ; state.LITERAL ; state.VALUE ; state.TAG ; state.FETCH ; state.READ_WAIT ; state.READ_SECTOR ; state.IDLE ;
++--------------------+-----------------+--------------------+--------------+------------------+----------------+------------------+---------------+-------------+-----------+-------------+-----------------+-------------------+------------+
+; state.IDLE         ; 0               ; 0                  ; 0            ; 0                ; 0              ; 0                ; 0             ; 0           ; 0         ; 0           ; 0               ; 0                 ; 0          ;
+; state.READ_SECTOR  ; 0               ; 0                  ; 0            ; 0                ; 0              ; 0                ; 0             ; 0           ; 0         ; 0           ; 0               ; 1                 ; 1          ;
+; state.READ_WAIT    ; 0               ; 0                  ; 0            ; 0                ; 0              ; 0                ; 0             ; 0           ; 0         ; 0           ; 1               ; 0                 ; 1          ;
+; state.FETCH        ; 0               ; 0                  ; 0            ; 0                ; 0              ; 0                ; 0             ; 0           ; 0         ; 1           ; 0               ; 0                 ; 1          ;
+; state.TAG          ; 0               ; 0                  ; 0            ; 0                ; 0              ; 0                ; 0             ; 0           ; 1         ; 0           ; 0               ; 0                 ; 1          ;
+; state.VALUE        ; 0               ; 0                  ; 0            ; 0                ; 0              ; 0                ; 0             ; 1           ; 0         ; 0           ; 0               ; 0                 ; 1          ;
+; state.LITERAL      ; 0               ; 0                  ; 0            ; 0                ; 0              ; 0                ; 1             ; 0           ; 0         ; 0           ; 0               ; 0                 ; 1          ;
+; state.REPEAT_VAL   ; 0               ; 0                  ; 0            ; 0                ; 0              ; 1                ; 0             ; 0           ; 0         ; 0           ; 0               ; 0                 ; 1          ;
+; state.VALIDATE     ; 0               ; 0                  ; 0            ; 0                ; 1              ; 0                ; 0             ; 0           ; 0         ; 0           ; 0               ; 0                 ; 1          ;
+; state.WRITE_WAIT   ; 0               ; 0                  ; 0            ; 1                ; 0              ; 0                ; 0             ; 0           ; 0         ; 0           ; 0               ; 0                 ; 1          ;
+; state.FINISH       ; 0               ; 0                  ; 1            ; 0                ; 0              ; 0                ; 0             ; 0           ; 0         ; 0           ; 0               ; 0                 ; 1          ;
+; state.NEXT_LITERAL ; 0               ; 1                  ; 0            ; 0                ; 0              ; 0                ; 0             ; 0           ; 0         ; 0           ; 0               ; 0                 ; 1          ;
+; state.RUN_FETCH    ; 1               ; 0                  ; 0            ; 0                ; 0              ; 0                ; 0             ; 0           ; 0         ; 0           ; 0               ; 0                 ; 1          ;
++--------------------+-----------------+--------------------+--------------+------------------+----------------+------------------+---------------+-------------+-----------+-------------+-----------------+-------------------+------------+
+
+
+Encoding Type:  One-Hot
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; State Machine - |sd_bridge|sd_transport:card|state                                                                                                                                                                                                                                                                                       ;
++-----------------+---------------+------------+-------------+-----------------+----------------+-------------+-------------+-------------+--------------+------------+------------+------------+-------------+-----------+---------------+-------------+-------------+----------+----------------+-----------+--------------+-------------+
+; Name            ; state.WFINISH ; state.WEND ; state.WSTOP ; state.WAIT_BUSY ; state.RESPONSE ; state.WCRC2 ; state.WCRC1 ; state.WDATA ; state.WSTART ; state.WGAP ; state.FAIL ; state.IDLE ; state.TRAIL ; state.CRC ; state.PAYLOAD ; state.TOKEN ; state.EXTRA ; state.R1 ; state.SEND_CMD ; state.GAP ; state.CLOCKS ; state.POWER ;
++-----------------+---------------+------------+-------------+-----------------+----------------+-------------+-------------+-------------+--------------+------------+------------+------------+-------------+-----------+---------------+-------------+-------------+----------+----------------+-----------+--------------+-------------+
+; state.POWER     ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 0           ;
+; state.CLOCKS    ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 1            ; 1           ;
+; state.GAP       ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 1         ; 0            ; 1           ;
+; state.SEND_CMD  ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 1              ; 0         ; 0            ; 1           ;
+; state.R1        ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 1        ; 0              ; 0         ; 0            ; 1           ;
+; state.EXTRA     ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 1           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.TOKEN     ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 1           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.PAYLOAD   ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 1             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.CRC       ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 1         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.TRAIL     ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 1           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.IDLE      ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 1          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.FAIL      ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 1          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.WGAP      ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 1          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.WSTART    ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 1            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.WDATA     ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 1           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.WCRC1     ; 0             ; 0          ; 0           ; 0               ; 0              ; 0           ; 1           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.WCRC2     ; 0             ; 0          ; 0           ; 0               ; 0              ; 1           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.RESPONSE  ; 0             ; 0          ; 0           ; 0               ; 1              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.WAIT_BUSY ; 0             ; 0          ; 0           ; 1               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.WSTOP     ; 0             ; 0          ; 1           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.WEND      ; 0             ; 1          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
+; state.WFINISH   ; 1             ; 0          ; 0           ; 0               ; 0              ; 0           ; 0           ; 0           ; 0            ; 0          ; 0          ; 0          ; 0           ; 0         ; 0             ; 0           ; 0           ; 0        ; 0              ; 0         ; 0            ; 1           ;
++-----------------+---------------+------------+-------------+-----------------+----------------+-------------+-------------+-------------+--------------+------------+------------+------------+-------------+-----------+---------------+-------------+-------------+----------+----------------+-----------+--------------+-------------+
+
+
++---------------------------------------------------------------------------------+
+; Registers Removed During Synthesis                                              ;
++----------------------------------------+----------------------------------------+
+; Register name                          ; Reason for Removal                     ;
++----------------------------------------+----------------------------------------+
+; status[64,65]                          ; Stuck at VCC due to stuck port data_in ;
+; status[66,67]                          ; Stuck at GND due to stuck port data_in ;
+; status[68,69]                          ; Stuck at VCC due to stuck port data_in ;
+; status[70..72]                         ; Stuck at GND due to stuck port data_in ;
+; status[73]                             ; Stuck at VCC due to stuck port data_in ;
+; status[74..77]                         ; Stuck at GND due to stuck port data_in ;
+; status[78]                             ; Stuck at VCC due to stuck port data_in ;
+; status[79..81]                         ; Stuck at GND due to stuck port data_in ;
+; status[82]                             ; Stuck at VCC due to stuck port data_in ;
+; status[83..85]                         ; Stuck at GND due to stuck port data_in ;
+; status[86]                             ; Stuck at VCC due to stuck port data_in ;
+; status[87]                             ; Stuck at GND due to stuck port data_in ;
+; status[88,89]                          ; Stuck at VCC due to stuck port data_in ;
+; status[90,91]                          ; Stuck at GND due to stuck port data_in ;
+; status[92]                             ; Stuck at VCC due to stuck port data_in ;
+; status[93]                             ; Stuck at GND due to stuck port data_in ;
+; status[94]                             ; Stuck at VCC due to stuck port data_in ;
+; status[95]                             ; Stuck at GND due to stuck port data_in ;
+; sd_transport:card|arg[3,5,7,8]         ; Merged with sd_transport:card|arg[1]   ;
+; sd_transport:card|arg[2,4,6]           ; Merged with sd_transport:card|arg[0]   ;
+; status[54,55]                          ; Merged with status[53]                 ;
+; status[52]                             ; Merged with status[51]                 ;
+; code[6,7]                              ; Merged with code[5]                    ;
+; code[4]                                ; Merged with code[3]                    ;
+; code[3]                                ; Stuck at GND due to stuck port data_in ;
+; status[51]                             ; Stuck at GND due to stuck port data_in ;
+; state~15                               ; Lost fanout                            ;
+; state~16                               ; Lost fanout                            ;
+; state~17                               ; Lost fanout                            ;
+; state~18                               ; Lost fanout                            ;
+; sd_transport:card|state~20             ; Lost fanout                            ;
+; sd_transport:card|state~21             ; Lost fanout                            ;
+; sd_transport:card|state~22             ; Lost fanout                            ;
+; sd_transport:card|state~23             ; Lost fanout                            ;
+; sd_transport:card|state~24             ; Lost fanout                            ;
+; Total Number of Removed Registers = 56 ;                                        ;
++----------------------------------------+----------------------------------------+
+
+
++------------------------------------------------------------------------------------+
+; Removed Registers Triggering Further Register Optimizations                        ;
++---------------+---------------------------+----------------------------------------+
+; Register name ; Reason for Removal        ; Registers Removed due to This Register ;
++---------------+---------------------------+----------------------------------------+
+; code[3]       ; Stuck at GND              ; status[51]                             ;
+;               ; due to stuck port data_in ;                                        ;
++---------------+---------------------------+----------------------------------------+
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 827   ;
+; Number of registers using Synchronous Clear  ; 64    ;
+; Number of registers using Synchronous Load   ; 63    ;
+; Number of registers using Asynchronous Clear ; 367   ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 654   ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Inverted Register Statistics                                                                                                                                                                                                                                                                                                              ;
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+
+; Inverted Register                                                                                                                                                                                                                                                                                                               ; Fan out ;
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+
+; sd_transport:card|sd_cs_n                                                                                                                                                                                                                                                                                                       ; 5       ;
+; sd_transport:card|sd_mosi                                                                                                                                                                                                                                                                                                       ; 2       ;
+; crc[1]                                                                                                                                                                                                                                                                                                                          ; 10      ;
+; crc[0]                                                                                                                                                                                                                                                                                                                          ; 8       ;
+; crc[3]                                                                                                                                                                                                                                                                                                                          ; 9       ;
+; crc[2]                                                                                                                                                                                                                                                                                                                          ; 11      ;
+; crc[5]                                                                                                                                                                                                                                                                                                                          ; 8       ;
+; crc[4]                                                                                                                                                                                                                                                                                                                          ; 9       ;
+; crc[7]                                                                                                                                                                                                                                                                                                                          ; 9       ;
+; crc[6]                                                                                                                                                                                                                                                                                                                          ; 12      ;
+; crc[9]                                                                                                                                                                                                                                                                                                                          ; 4       ;
+; crc[8]                                                                                                                                                                                                                                                                                                                          ; 4       ;
+; crc[11]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[10]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[13]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[12]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[15]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[14]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[17]                                                                                                                                                                                                                                                                                                                         ; 3       ;
+; crc[16]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[19]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[18]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[21]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[20]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[23]                                                                                                                                                                                                                                                                                                                         ; 3       ;
+; crc[22]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[25]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[24]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[27]                                                                                                                                                                                                                                                                                                                         ; 3       ;
+; crc[26]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[29]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[28]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[31]                                                                                                                                                                                                                                                                                                                         ; 4       ;
+; crc[30]                                                                                                                                                                                                                                                                                                                         ; 3       ;
+; code[0]                                                                                                                                                                                                                                                                                                                         ; 3       ;
+; sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|jtag_ir_reg[2] ; 2       ;
+; sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|jtag_ir_reg[1] ; 3       ;
+; Total number of inverted registers = 37                                                                                                                                                                                                                                                                                         ;         ;
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+
+
+
++----------------------------------------------+
+; Registers Packed Into Inferred Megafunctions ;
++----------------+------------------+----------+
+; Register Name  ; Megafunction     ; Type     ;
++----------------+------------------+----------+
+; result_q[0..7] ; result_mem_rtl_0 ; RAM      ;
+; enc[0..7]      ; packed_mem_rtl_0 ; RAM      ;
+; wr_data[0..7]  ; staging_rtl_0    ; RAM      ;
++----------------+------------------+----------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                         ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output               ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------+
+; 3:1                ; 7 bits    ; 14 LEs        ; 7 LEs                ; 7 LEs                  ; Yes        ; |sd_bridge|sd_transport:card|block_no[6] ;
+; 3:1                ; 3 bits    ; 6 LEs         ; 3 LEs                ; 3 LEs                  ; Yes        ; |sd_bridge|sd_transport:card|bit_no[1]   ;
+; 3:1                ; 113 bits  ; 226 LEs       ; 113 LEs              ; 113 LEs                ; Yes        ; |sd_bridge|shift[100]                    ;
+; 3:1                ; 64 bits   ; 128 LEs       ; 64 LEs               ; 64 LEs                 ; Yes        ; |sd_bridge|shift[32]                     ;
+; 4:1                ; 27 bits   ; 54 LEs        ; 54 LEs               ; 0 LEs                  ; Yes        ; |sd_bridge|sd_transport:card|timer[7]    ;
+; 4:1                ; 7 bits    ; 14 LEs        ; 7 LEs                ; 7 LEs                  ; Yes        ; |sd_bridge|sd_transport:card|div[0]      ;
+; 4:1                ; 7 bits    ; 14 LEs        ; 7 LEs                ; 7 LEs                  ; Yes        ; |sd_bridge|more[6]                       ;
+; 5:1                ; 39 bits   ; 117 LEs       ; 39 LEs               ; 78 LEs                 ; Yes        ; |sd_bridge|lba[14]                       ;
+; 6:1                ; 16 bits   ; 64 LEs        ; 32 LEs               ; 32 LEs                 ; Yes        ; |sd_bridge|sd_transport:card|check[2]    ;
+; 7:1                ; 14 bits   ; 56 LEs        ; 14 LEs               ; 42 LEs                 ; Yes        ; |sd_bridge|index[12]                     ;
+; 8:1                ; 16 bits   ; 80 LEs        ; 16 LEs               ; 64 LEs                 ; Yes        ; |sd_bridge|pos[1]                        ;
+; 13:1               ; 2 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |sd_bridge|code[3]                       ;
+; 76:1               ; 5 bits    ; 250 LEs       ; 125 LEs              ; 125 LEs                ; Yes        ; |sd_bridge|sd_transport:card|cmd[5]      ;
+; 76:1               ; 23 bits   ; 1150 LEs      ; 46 LEs               ; 1104 LEs               ; Yes        ; |sd_bridge|sd_transport:card|arg[11]     ;
+; 20:1               ; 10 bits   ; 130 LEs       ; 30 LEs               ; 100 LEs                ; Yes        ; |sd_bridge|sd_transport:card|count[5]    ;
+; 8:1                ; 32 bits   ; 160 LEs       ; 64 LEs               ; 96 LEs                 ; Yes        ; |sd_bridge|crc[0]                        ;
+; 12:1               ; 2 bits    ; 16 LEs        ; 12 LEs               ; 4 LEs                  ; No         ; |sd_bridge|state                         ;
+; 14:1               ; 2 bits    ; 18 LEs        ; 10 LEs               ; 8 LEs                  ; No         ; |sd_bridge|state                         ;
+; 26:1               ; 5 bits    ; 85 LEs        ; 30 LEs               ; 55 LEs                 ; No         ; |sd_bridge|sd_transport:card|state       ;
+; 28:1               ; 2 bits    ; 36 LEs        ; 10 LEs               ; 26 LEs                 ; No         ; |sd_bridge|sd_transport:card|state       ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------+
+
+
++-----------------------------------------------------------------------------------+
+; Source assignments for altsyncram:result_mem_rtl_0|altsyncram_i6d1:auto_generated ;
++---------------------------------+--------------------+------+---------------------+
+; Assignment                      ; Value              ; From ; To                  ;
++---------------------------------+--------------------+------+---------------------+
+; OPTIMIZE_POWER_DURING_SYNTHESIS ; NORMAL_COMPILATION ; -    ; -                   ;
++---------------------------------+--------------------+------+---------------------+
+
+
++-----------------------------------------------------------------------------------+
+; Source assignments for altsyncram:packed_mem_rtl_0|altsyncram_m6d1:auto_generated ;
++---------------------------------+--------------------+------+---------------------+
+; Assignment                      ; Value              ; From ; To                  ;
++---------------------------------+--------------------+------+---------------------+
+; OPTIMIZE_POWER_DURING_SYNTHESIS ; NORMAL_COMPILATION ; -    ; -                   ;
++---------------------------------+--------------------+------+---------------------+
+
+
++--------------------------------------------------------------------------------+
+; Source assignments for altsyncram:staging_rtl_0|altsyncram_07h1:auto_generated ;
++---------------------------------+--------------------+------+------------------+
+; Assignment                      ; Value              ; From ; To               ;
++---------------------------------+--------------------+------+------------------+
+; OPTIMIZE_POWER_DURING_SYNTHESIS ; NORMAL_COMPILATION ; -    ; -                ;
++---------------------------------+--------------------+------+------------------+
+
+
++------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: sld_virtual_jtag:vj ;
++-------------------------+------------------+---------------------+
+; Parameter Name          ; Value            ; Type                ;
++-------------------------+------------------+---------------------+
+; sld_auto_instance_index ; NO               ; String              ;
+; sld_instance_index      ; 0                ; Signed Integer      ;
+; sld_ir_width            ; 3                ; Signed Integer      ;
+; sld_sim_n_scan          ; 0                ; Signed Integer      ;
+; sld_sim_action          ; UNUSED           ; String              ;
+; sld_sim_total_length    ; 0                ; Signed Integer      ;
+; lpm_type                ; sld_virtual_jtag ; String              ;
+; lpm_hint                ; UNUSED           ; String              ;
++-------------------------+------------------+---------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: sd_transport:card ;
++----------------+--------+--------------------------------------+
+; Parameter Name ; Value  ; Type                                 ;
++----------------+--------+--------------------------------------+
+; POWER_CYCLES   ; 100000 ; Signed Integer                       ;
++----------------+--------+--------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: altsyncram:result_mem_rtl_0 ;
++------------------------------------+----------------------+------------------+
+; Parameter Name                     ; Value                ; Type             ;
++------------------------------------+----------------------+------------------+
+; BYTE_SIZE_BLOCK                    ; 8                    ; Untyped          ;
+; AUTO_CARRY_CHAINS                  ; ON                   ; AUTO_CARRY       ;
+; IGNORE_CARRY_BUFFERS               ; OFF                  ; IGNORE_CARRY     ;
+; AUTO_CASCADE_CHAINS                ; ON                   ; AUTO_CASCADE     ;
+; IGNORE_CASCADE_BUFFERS             ; OFF                  ; IGNORE_CASCADE   ;
+; WIDTH_BYTEENA                      ; 1                    ; Untyped          ;
+; OPERATION_MODE                     ; DUAL_PORT            ; Untyped          ;
+; WIDTH_A                            ; 8                    ; Untyped          ;
+; WIDTHAD_A                          ; 12                   ; Untyped          ;
+; NUMWORDS_A                         ; 4096                 ; Untyped          ;
+; OUTDATA_REG_A                      ; UNREGISTERED         ; Untyped          ;
+; ADDRESS_ACLR_A                     ; NONE                 ; Untyped          ;
+; OUTDATA_ACLR_A                     ; NONE                 ; Untyped          ;
+; WRCONTROL_ACLR_A                   ; NONE                 ; Untyped          ;
+; INDATA_ACLR_A                      ; NONE                 ; Untyped          ;
+; BYTEENA_ACLR_A                     ; NONE                 ; Untyped          ;
+; WIDTH_B                            ; 8                    ; Untyped          ;
+; WIDTHAD_B                          ; 12                   ; Untyped          ;
+; NUMWORDS_B                         ; 4096                 ; Untyped          ;
+; INDATA_REG_B                       ; CLOCK1               ; Untyped          ;
+; WRCONTROL_WRADDRESS_REG_B          ; CLOCK1               ; Untyped          ;
+; RDCONTROL_REG_B                    ; CLOCK1               ; Untyped          ;
+; ADDRESS_REG_B                      ; CLOCK1               ; Untyped          ;
+; OUTDATA_REG_B                      ; UNREGISTERED         ; Untyped          ;
+; BYTEENA_REG_B                      ; CLOCK1               ; Untyped          ;
+; INDATA_ACLR_B                      ; NONE                 ; Untyped          ;
+; WRCONTROL_ACLR_B                   ; NONE                 ; Untyped          ;
+; ADDRESS_ACLR_B                     ; NONE                 ; Untyped          ;
+; OUTDATA_ACLR_B                     ; NONE                 ; Untyped          ;
+; RDCONTROL_ACLR_B                   ; NONE                 ; Untyped          ;
+; BYTEENA_ACLR_B                     ; NONE                 ; Untyped          ;
+; WIDTH_BYTEENA_A                    ; 1                    ; Untyped          ;
+; WIDTH_BYTEENA_B                    ; 1                    ; Untyped          ;
+; RAM_BLOCK_TYPE                     ; AUTO                 ; Untyped          ;
+; BYTE_SIZE                          ; 8                    ; Untyped          ;
+; READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE            ; Untyped          ;
+; READ_DURING_WRITE_MODE_PORT_A      ; NEW_DATA_NO_NBE_READ ; Untyped          ;
+; READ_DURING_WRITE_MODE_PORT_B      ; NEW_DATA_NO_NBE_READ ; Untyped          ;
+; INIT_FILE                          ; UNUSED               ; Untyped          ;
+; INIT_FILE_LAYOUT                   ; PORT_A               ; Untyped          ;
+; MAXIMUM_DEPTH                      ; 0                    ; Untyped          ;
+; CLOCK_ENABLE_INPUT_A               ; NORMAL               ; Untyped          ;
+; CLOCK_ENABLE_INPUT_B               ; NORMAL               ; Untyped          ;
+; CLOCK_ENABLE_OUTPUT_A              ; NORMAL               ; Untyped          ;
+; CLOCK_ENABLE_OUTPUT_B              ; NORMAL               ; Untyped          ;
+; CLOCK_ENABLE_CORE_A                ; USE_INPUT_CLKEN      ; Untyped          ;
+; CLOCK_ENABLE_CORE_B                ; USE_INPUT_CLKEN      ; Untyped          ;
+; ENABLE_ECC                         ; FALSE                ; Untyped          ;
+; ECC_PIPELINE_STAGE_ENABLED         ; FALSE                ; Untyped          ;
+; WIDTH_ECCSTATUS                    ; 3                    ; Untyped          ;
+; DEVICE_FAMILY                      ; Cyclone IV E         ; Untyped          ;
+; CBXI_PARAMETER                     ; altsyncram_i6d1      ; Untyped          ;
++------------------------------------+----------------------+------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: altsyncram:packed_mem_rtl_0 ;
++------------------------------------+----------------------+------------------+
+; Parameter Name                     ; Value                ; Type             ;
++------------------------------------+----------------------+------------------+
+; BYTE_SIZE_BLOCK                    ; 8                    ; Untyped          ;
+; AUTO_CARRY_CHAINS                  ; ON                   ; AUTO_CARRY       ;
+; IGNORE_CARRY_BUFFERS               ; OFF                  ; IGNORE_CARRY     ;
+; AUTO_CASCADE_CHAINS                ; ON                   ; AUTO_CASCADE     ;
+; IGNORE_CASCADE_BUFFERS             ; OFF                  ; IGNORE_CASCADE   ;
+; WIDTH_BYTEENA                      ; 1                    ; Untyped          ;
+; OPERATION_MODE                     ; DUAL_PORT            ; Untyped          ;
+; WIDTH_A                            ; 8                    ; Untyped          ;
+; WIDTHAD_A                          ; 13                   ; Untyped          ;
+; NUMWORDS_A                         ; 8192                 ; Untyped          ;
+; OUTDATA_REG_A                      ; UNREGISTERED         ; Untyped          ;
+; ADDRESS_ACLR_A                     ; NONE                 ; Untyped          ;
+; OUTDATA_ACLR_A                     ; NONE                 ; Untyped          ;
+; WRCONTROL_ACLR_A                   ; NONE                 ; Untyped          ;
+; INDATA_ACLR_A                      ; NONE                 ; Untyped          ;
+; BYTEENA_ACLR_A                     ; NONE                 ; Untyped          ;
+; WIDTH_B                            ; 8                    ; Untyped          ;
+; WIDTHAD_B                          ; 13                   ; Untyped          ;
+; NUMWORDS_B                         ; 8192                 ; Untyped          ;
+; INDATA_REG_B                       ; CLOCK1               ; Untyped          ;
+; WRCONTROL_WRADDRESS_REG_B          ; CLOCK1               ; Untyped          ;
+; RDCONTROL_REG_B                    ; CLOCK1               ; Untyped          ;
+; ADDRESS_REG_B                      ; CLOCK1               ; Untyped          ;
+; OUTDATA_REG_B                      ; UNREGISTERED         ; Untyped          ;
+; BYTEENA_REG_B                      ; CLOCK1               ; Untyped          ;
+; INDATA_ACLR_B                      ; NONE                 ; Untyped          ;
+; WRCONTROL_ACLR_B                   ; NONE                 ; Untyped          ;
+; ADDRESS_ACLR_B                     ; NONE                 ; Untyped          ;
+; OUTDATA_ACLR_B                     ; NONE                 ; Untyped          ;
+; RDCONTROL_ACLR_B                   ; NONE                 ; Untyped          ;
+; BYTEENA_ACLR_B                     ; NONE                 ; Untyped          ;
+; WIDTH_BYTEENA_A                    ; 1                    ; Untyped          ;
+; WIDTH_BYTEENA_B                    ; 1                    ; Untyped          ;
+; RAM_BLOCK_TYPE                     ; AUTO                 ; Untyped          ;
+; BYTE_SIZE                          ; 8                    ; Untyped          ;
+; READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE            ; Untyped          ;
+; READ_DURING_WRITE_MODE_PORT_A      ; NEW_DATA_NO_NBE_READ ; Untyped          ;
+; READ_DURING_WRITE_MODE_PORT_B      ; NEW_DATA_NO_NBE_READ ; Untyped          ;
+; INIT_FILE                          ; UNUSED               ; Untyped          ;
+; INIT_FILE_LAYOUT                   ; PORT_A               ; Untyped          ;
+; MAXIMUM_DEPTH                      ; 0                    ; Untyped          ;
+; CLOCK_ENABLE_INPUT_A               ; NORMAL               ; Untyped          ;
+; CLOCK_ENABLE_INPUT_B               ; NORMAL               ; Untyped          ;
+; CLOCK_ENABLE_OUTPUT_A              ; NORMAL               ; Untyped          ;
+; CLOCK_ENABLE_OUTPUT_B              ; NORMAL               ; Untyped          ;
+; CLOCK_ENABLE_CORE_A                ; USE_INPUT_CLKEN      ; Untyped          ;
+; CLOCK_ENABLE_CORE_B                ; USE_INPUT_CLKEN      ; Untyped          ;
+; ENABLE_ECC                         ; FALSE                ; Untyped          ;
+; ECC_PIPELINE_STAGE_ENABLED         ; FALSE                ; Untyped          ;
+; WIDTH_ECCSTATUS                    ; 3                    ; Untyped          ;
+; DEVICE_FAMILY                      ; Cyclone IV E         ; Untyped          ;
+; CBXI_PARAMETER                     ; altsyncram_m6d1      ; Untyped          ;
++------------------------------------+----------------------+------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: altsyncram:staging_rtl_0  ;
++------------------------------------+----------------------+----------------+
+; Parameter Name                     ; Value                ; Type           ;
++------------------------------------+----------------------+----------------+
+; BYTE_SIZE_BLOCK                    ; 8                    ; Untyped        ;
+; AUTO_CARRY_CHAINS                  ; ON                   ; AUTO_CARRY     ;
+; IGNORE_CARRY_BUFFERS               ; OFF                  ; IGNORE_CARRY   ;
+; AUTO_CASCADE_CHAINS                ; ON                   ; AUTO_CASCADE   ;
+; IGNORE_CASCADE_BUFFERS             ; OFF                  ; IGNORE_CASCADE ;
+; WIDTH_BYTEENA                      ; 1                    ; Untyped        ;
+; OPERATION_MODE                     ; DUAL_PORT            ; Untyped        ;
+; WIDTH_A                            ; 8                    ; Untyped        ;
+; WIDTHAD_A                          ; 15                   ; Untyped        ;
+; NUMWORDS_A                         ; 32768                ; Untyped        ;
+; OUTDATA_REG_A                      ; UNREGISTERED         ; Untyped        ;
+; ADDRESS_ACLR_A                     ; NONE                 ; Untyped        ;
+; OUTDATA_ACLR_A                     ; NONE                 ; Untyped        ;
+; WRCONTROL_ACLR_A                   ; NONE                 ; Untyped        ;
+; INDATA_ACLR_A                      ; NONE                 ; Untyped        ;
+; BYTEENA_ACLR_A                     ; NONE                 ; Untyped        ;
+; WIDTH_B                            ; 8                    ; Untyped        ;
+; WIDTHAD_B                          ; 15                   ; Untyped        ;
+; NUMWORDS_B                         ; 32768                ; Untyped        ;
+; INDATA_REG_B                       ; CLOCK1               ; Untyped        ;
+; WRCONTROL_WRADDRESS_REG_B          ; CLOCK1               ; Untyped        ;
+; RDCONTROL_REG_B                    ; CLOCK1               ; Untyped        ;
+; ADDRESS_REG_B                      ; CLOCK0               ; Untyped        ;
+; OUTDATA_REG_B                      ; UNREGISTERED         ; Untyped        ;
+; BYTEENA_REG_B                      ; CLOCK1               ; Untyped        ;
+; INDATA_ACLR_B                      ; NONE                 ; Untyped        ;
+; WRCONTROL_ACLR_B                   ; NONE                 ; Untyped        ;
+; ADDRESS_ACLR_B                     ; NONE                 ; Untyped        ;
+; OUTDATA_ACLR_B                     ; NONE                 ; Untyped        ;
+; RDCONTROL_ACLR_B                   ; NONE                 ; Untyped        ;
+; BYTEENA_ACLR_B                     ; NONE                 ; Untyped        ;
+; WIDTH_BYTEENA_A                    ; 1                    ; Untyped        ;
+; WIDTH_BYTEENA_B                    ; 1                    ; Untyped        ;
+; RAM_BLOCK_TYPE                     ; AUTO                 ; Untyped        ;
+; BYTE_SIZE                          ; 8                    ; Untyped        ;
+; READ_DURING_WRITE_MODE_MIXED_PORTS ; OLD_DATA             ; Untyped        ;
+; READ_DURING_WRITE_MODE_PORT_A      ; NEW_DATA_NO_NBE_READ ; Untyped        ;
+; READ_DURING_WRITE_MODE_PORT_B      ; NEW_DATA_NO_NBE_READ ; Untyped        ;
+; INIT_FILE                          ; UNUSED               ; Untyped        ;
+; INIT_FILE_LAYOUT                   ; PORT_A               ; Untyped        ;
+; MAXIMUM_DEPTH                      ; 0                    ; Untyped        ;
+; CLOCK_ENABLE_INPUT_A               ; NORMAL               ; Untyped        ;
+; CLOCK_ENABLE_INPUT_B               ; NORMAL               ; Untyped        ;
+; CLOCK_ENABLE_OUTPUT_A              ; NORMAL               ; Untyped        ;
+; CLOCK_ENABLE_OUTPUT_B              ; NORMAL               ; Untyped        ;
+; CLOCK_ENABLE_CORE_A                ; USE_INPUT_CLKEN      ; Untyped        ;
+; CLOCK_ENABLE_CORE_B                ; USE_INPUT_CLKEN      ; Untyped        ;
+; ENABLE_ECC                         ; FALSE                ; Untyped        ;
+; ECC_PIPELINE_STAGE_ENABLED         ; FALSE                ; Untyped        ;
+; WIDTH_ECCSTATUS                    ; 3                    ; Untyped        ;
+; DEVICE_FAMILY                      ; Cyclone IV E         ; Untyped        ;
+; CBXI_PARAMETER                     ; altsyncram_07h1      ; Untyped        ;
++------------------------------------+----------------------+----------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------+
+; altsyncram Parameter Settings by Entity Instance                        ;
++-------------------------------------------+-----------------------------+
+; Name                                      ; Value                       ;
++-------------------------------------------+-----------------------------+
+; Number of entity instances                ; 3                           ;
+; Entity Instance                           ; altsyncram:result_mem_rtl_0 ;
+;     -- OPERATION_MODE                     ; DUAL_PORT                   ;
+;     -- WIDTH_A                            ; 8                           ;
+;     -- NUMWORDS_A                         ; 4096                        ;
+;     -- OUTDATA_REG_A                      ; UNREGISTERED                ;
+;     -- WIDTH_B                            ; 8                           ;
+;     -- NUMWORDS_B                         ; 4096                        ;
+;     -- ADDRESS_REG_B                      ; CLOCK1                      ;
+;     -- OUTDATA_REG_B                      ; UNREGISTERED                ;
+;     -- RAM_BLOCK_TYPE                     ; AUTO                        ;
+;     -- READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE                   ;
+; Entity Instance                           ; altsyncram:packed_mem_rtl_0 ;
+;     -- OPERATION_MODE                     ; DUAL_PORT                   ;
+;     -- WIDTH_A                            ; 8                           ;
+;     -- NUMWORDS_A                         ; 8192                        ;
+;     -- OUTDATA_REG_A                      ; UNREGISTERED                ;
+;     -- WIDTH_B                            ; 8                           ;
+;     -- NUMWORDS_B                         ; 8192                        ;
+;     -- ADDRESS_REG_B                      ; CLOCK1                      ;
+;     -- OUTDATA_REG_B                      ; UNREGISTERED                ;
+;     -- RAM_BLOCK_TYPE                     ; AUTO                        ;
+;     -- READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE                   ;
+; Entity Instance                           ; altsyncram:staging_rtl_0    ;
+;     -- OPERATION_MODE                     ; DUAL_PORT                   ;
+;     -- WIDTH_A                            ; 8                           ;
+;     -- NUMWORDS_A                         ; 32768                       ;
+;     -- OUTDATA_REG_A                      ; UNREGISTERED                ;
+;     -- WIDTH_B                            ; 8                           ;
+;     -- NUMWORDS_B                         ; 32768                       ;
+;     -- ADDRESS_REG_B                      ; CLOCK0                      ;
+;     -- OUTDATA_REG_B                      ; UNREGISTERED                ;
+;     -- RAM_BLOCK_TYPE                     ; AUTO                        ;
+;     -- READ_DURING_WRITE_MODE_MIXED_PORTS ; OLD_DATA                    ;
++-------------------------------------------+-----------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "sld_virtual_jtag:vj"                                                                                                   ;
++--------------------+--------+----------+----------------------------------------------------------------------------------------------------------+
+; Port               ; Type   ; Severity ; Details                                                                                                  ;
++--------------------+--------+----------+----------------------------------------------------------------------------------------------------------+
+; ir_out             ; Input  ; Info     ; Stuck at GND                                                                                             ;
+; virtual_state_e1dr ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; virtual_state_pdr  ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; virtual_state_e2dr ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; virtual_state_cir  ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; virtual_state_uir  ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; tms                ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_tlr     ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_rti     ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_sdrs    ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_cdr     ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_sdr     ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_e1dr    ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_pdr     ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_e2dr    ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_udr     ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_sirs    ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_cir     ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_sir     ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_e1ir    ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_pir     ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_e2ir    ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
+; jtag_state_uir     ; Output ; Warning  ; Declared by entity but not connected by instance. Logic that only feeds a dangling port will be removed. ;
++--------------------+--------+----------+----------------------------------------------------------------------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------+
+; Virtual JTAG Settings                                                                                                                 ;
++----------------+------------+------------------+----------+---------+-----------------+-------------------------+---------------------+
+; Instance Index ; Auto Index ; Index Reassigned ; IR Width ; Address ; USER1 DR length ; VIR capture instruction ; Hierarchy Location  ;
++----------------+------------+------------------+----------+---------+-----------------+-------------------------+---------------------+
+; 0              ; NO         ; NO               ; 3        ; 0x10    ; 5               ; 0x0B                    ; sld_virtual_jtag:vj ;
++----------------+------------+------------------+----------+---------+-----------------+-------------------------+---------------------+
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; boundary_port         ; 36                          ;
+; cycloneiii_ff         ; 750                         ;
+;     CLR               ; 72                          ;
+;     CLR SCLR          ; 9                           ;
+;     CLR SLD           ; 1                           ;
+;     ENA               ; 328                         ;
+;     ENA CLR           ; 185                         ;
+;     ENA CLR SCLR      ; 23                          ;
+;     ENA CLR SCLR SLD  ; 3                           ;
+;     ENA CLR SLD       ; 50                          ;
+;     ENA SCLR          ; 17                          ;
+;     plain             ; 62                          ;
+; cycloneiii_lcell_comb ; 1182                        ;
+;     arith             ; 147                         ;
+;         2 data inputs ; 146                         ;
+;         3 data inputs ; 1                           ;
+;     normal            ; 1035                        ;
+;         0 data inputs ; 1                           ;
+;         1 data inputs ; 15                          ;
+;         2 data inputs ; 98                          ;
+;         3 data inputs ; 181                         ;
+;         4 data inputs ; 740                         ;
+; cycloneiii_ram_block  ; 48                          ;
+;                       ;                             ;
+; Max LUT depth         ; 11.00                       ;
+; Average LUT depth     ; 4.55                        ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:02     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Wed Dec 16 10:58:15 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off sd_bridge -c sd_bridge
+Info (20032): Parallel compilation is enabled and will use up to 4 processors
+Info (12021): Found 1 design units, including 1 entities, in source file sd_bridge.sv
+    Info (12023): Found entity 1: sd_bridge File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_bridge.sv Line: 5
+Info (12021): Found 1 design units, including 1 entities, in source file sd_transport.sv
+    Info (12023): Found entity 1: sd_transport File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_transport.sv Line: 2
+Info (12127): Elaborating entity "sd_bridge" for the top level hierarchy
+Warning (10230): Verilog HDL assignment warning at sd_bridge.sv(122): truncated value with size 32 to match size of target (8) File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_bridge.sv Line: 122
+Info (12128): Elaborating entity "sld_virtual_jtag" for hierarchy "sld_virtual_jtag:vj" File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_bridge.sv Line: 15
+Info (12130): Elaborated megafunction instantiation "sld_virtual_jtag:vj" File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_bridge.sv Line: 15
+Info (12133): Instantiated megafunction "sld_virtual_jtag:vj" with the following parameter: File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_bridge.sv Line: 15
+    Info (12134): Parameter "sld_auto_instance_index" = "NO"
+    Info (12134): Parameter "sld_instance_index" = "0"
+    Info (12134): Parameter "sld_ir_width" = "3"
+Info (12128): Elaborating entity "sld_virtual_jtag_basic" for hierarchy "sld_virtual_jtag:vj|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag.v Line: 152
+Info (12131): Elaborated megafunction instantiation "sld_virtual_jtag:vj|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst", which is child of megafunction instantiation "sld_virtual_jtag:vj" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag.v Line: 152
+Info (12128): Elaborating entity "sld_virtual_jtag_impl" for hierarchy "sld_virtual_jtag:vj|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag_basic.v Line: 152
+Info (12131): Elaborated megafunction instantiation "sld_virtual_jtag:vj|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst", which is child of megafunction instantiation "sld_virtual_jtag:vj" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag_basic.v Line: 152
+Info (12128): Elaborating entity "sld_jtag_endpoint_adapter" for hierarchy "sld_virtual_jtag:vj|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst|sld_jtag_endpoint_adapter:jtag_signal_adapter" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag_basic.v Line: 415
+Info (12128): Elaborating entity "sld_jtag_endpoint_adapter_impl" for hierarchy "sld_virtual_jtag:vj|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst|sld_jtag_endpoint_adapter:jtag_signal_adapter|sld_jtag_endpoint_adapter_impl:sld_jtag_endpoint_adapter_impl_inst" File: d:/quartus/quartus/libraries/megafunctions/sld_jtag_endpoint_adapter.vhd Line: 232
+Info (12128): Elaborating entity "sd_transport" for hierarchy "sd_transport:card" File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_bridge.sv Line: 79
+Info (10264): Verilog HDL Case Statement information at sd_transport.sv(101): all case item expressions in this case statement are onehot File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_transport.sv Line: 101
+Info (11170): Starting IP generation for the debug fabric: alt_sld_fab.
+Info (11172): 2026.12.16.10:58:23 Progress: Loading sld0a4788a4/alt_sld_fab_wrapper_hw.tcl
+Info (11172): Alt_sld_fab.alt_sld_fab: SLD fabric agents which did not specify prefer_host were connected to JTAG
+Info (11172): Alt_sld_fab: Generating "alt_sld_fab" for QUARTUS_SYNTH
+Info (11172): Alt_sld_fab: "alt_sld_fab" instantiated alt_sld_fab "alt_sld_fab"
+Info (11172): Presplit: "alt_sld_fab" instantiated altera_super_splitter "presplit"
+Info (11172): Splitter: "alt_sld_fab" instantiated altera_sld_splitter "splitter"
+Info (11172): Sldfabric: "alt_sld_fab" instantiated altera_sld_jtag_hub "sldfabric"
+Info (11172): Ident: "alt_sld_fab" instantiated altera_connection_identification_hub "ident"
+Info (11172): Alt_sld_fab: Done "alt_sld_fab" with 6 modules, 6 files
+Info (11171): Finished IP generation for the debug fabric: alt_sld_fab.
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sld0a4788a4/alt_sld_fab.v
+    Info (12023): Found entity 1: alt_sld_fab File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/alt_sld_fab.v Line: 9
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab.v
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab.v Line: 9
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_ident.sv
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_ident File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_ident.sv Line: 33
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_presplit.sv
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_presplit File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_presplit.sv Line: 3
+Info (12021): Found 2 design units, including 1 entities, in source file db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd
+    Info (12022): Found design unit 1: alt_sld_fab_alt_sld_fab_sldfabric-rtl File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd Line: 102
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_sldfabric File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd Line: 11
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_splitter.sv
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_splitter File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/ip/sld0a4788a4/submodules/alt_sld_fab_alt_sld_fab_splitter.sv Line: 3
+Warning (276027): Inferred dual-clock RAM node "result_mem_rtl_0" from synchronous design logic.  The read-during-write behavior of a dual-clock RAM is undefined and may not match the behavior of the original design.
+Warning (276027): Inferred dual-clock RAM node "packed_mem_rtl_0" from synchronous design logic.  The read-during-write behavior of a dual-clock RAM is undefined and may not match the behavior of the original design.
+Info (19000): Inferred 3 megafunctions from design logic
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "result_mem_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 12
+        Info (286033): Parameter NUMWORDS_A set to 4096
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 12
+        Info (286033): Parameter NUMWORDS_B set to 4096
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK1
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "packed_mem_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 13
+        Info (286033): Parameter NUMWORDS_A set to 8192
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 13
+        Info (286033): Parameter NUMWORDS_B set to 8192
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK1
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "staging_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 15
+        Info (286033): Parameter NUMWORDS_A set to 32768
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 15
+        Info (286033): Parameter NUMWORDS_B set to 32768
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+Info (12130): Elaborated megafunction instantiation "altsyncram:result_mem_rtl_0"
+Info (12133): Instantiated megafunction "altsyncram:result_mem_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "12"
+    Info (12134): Parameter "NUMWORDS_A" = "4096"
+    Info (12134): Parameter "WIDTH_B" = "8"
+    Info (12134): Parameter "WIDTHAD_B" = "12"
+    Info (12134): Parameter "NUMWORDS_B" = "4096"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK1"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_i6d1.tdf
+    Info (12023): Found entity 1: altsyncram_i6d1 File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/altsyncram_i6d1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "altsyncram:packed_mem_rtl_0"
+Info (12133): Instantiated megafunction "altsyncram:packed_mem_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "13"
+    Info (12134): Parameter "NUMWORDS_A" = "8192"
+    Info (12134): Parameter "WIDTH_B" = "8"
+    Info (12134): Parameter "WIDTHAD_B" = "13"
+    Info (12134): Parameter "NUMWORDS_B" = "8192"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK1"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_m6d1.tdf
+    Info (12023): Found entity 1: altsyncram_m6d1 File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/altsyncram_m6d1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "altsyncram:staging_rtl_0"
+Info (12133): Instantiated megafunction "altsyncram:staging_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "15"
+    Info (12134): Parameter "NUMWORDS_A" = "32768"
+    Info (12134): Parameter "WIDTH_B" = "8"
+    Info (12134): Parameter "WIDTHAD_B" = "15"
+    Info (12134): Parameter "NUMWORDS_B" = "32768"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "READ_DURING_WRITE_MODE_MIXED_PORTS" = "OLD_DATA"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_07h1.tdf
+    Info (12023): Found entity 1: altsyncram_07h1 File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/altsyncram_07h1.tdf Line: 32
+Info (12021): Found 1 design units, including 1 entities, in source file db/decode_msa.tdf
+    Info (12023): Found entity 1: decode_msa File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/decode_msa.tdf Line: 23
+Info (12021): Found 1 design units, including 1 entities, in source file db/mux_6nb.tdf
+    Info (12023): Found entity 1: mux_6nb File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/db/mux_6nb.tdf Line: 23
+Warning (12241): 1 hierarchies have connectivity warnings - see the Connectivity Checks report folder
+Info (13000): Registers with preset signals will power-up high File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_transport.sv Line: 7
+Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
+Warning (13024): Output pins are stuck at VCC or GND
+    Warning (13410): Pin "tft_bl" is stuck at GND File: C:/Users/12076/Desktop/test/35_tft_video_480x272/transfer/sd_bridge.sv Line: 5
+Info (286031): Timing-Driven Synthesis is running on partition "Top"
+Info (17049): 9 registers lost all their fanouts during netlist optimizations.
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 1704 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 6 input pins
+    Info (21059): Implemented 5 output pins
+    Info (21061): Implemented 1644 logic cells
+    Info (21064): Implemented 48 RAM segments
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 6 warnings
+    Info: Peak virtual memory: 4929 megabytes
+    Info: Processing ended: Wed Dec 16 10:58:33 2026
+    Info: Elapsed time: 00:00:18
+    Info: Total CPU time (on all processors): 00:00:29
+
+

@@ -1,0 +1,16 @@
+Fitter Status : Successful - Fri Dec 18 09:57:34 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : jellyfish
+Top-level Entity Name : jellyfish
+Family : Cyclone IV E
+Device : EP4CE10F17C8
+Timing Models : Final
+Total logic elements : 2,906 / 10,320 ( 28 % )
+    Total combinational functions : 2,056 / 10,320 ( 20 % )
+    Dedicated logic registers : 1,406 / 10,320 ( 14 % )
+Total registers : 1406
+Total pins : 23 / 180 ( 13 % )
+Total virtual pins : 0
+Total memory bits : 334,848 / 423,936 ( 79 % )
+Embedded Multiplier 9-bit elements : 46 / 46 ( 100 % )
+Total PLLs : 1 / 2 ( 50 % )

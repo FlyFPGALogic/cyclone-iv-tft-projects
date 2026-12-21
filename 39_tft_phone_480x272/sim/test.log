@@ -1,0 +1,24 @@
+tb_compact.log
+# PASS missing VIDEO.BIN, rendered text, pressing KEY3
+# PASS address mode byte=1
+# PASS SPI, FAT32, 7 full scans, rotation, pause, frame cadence and EOF loop
+# Errors: 0, Warnings: 0
+tb_game.log
+# PASS home and start, physics, pause, all collisions, 105 gates, BCD, difficulty, restart, best
+# Errors: 0, Warnings: 0
+tb_phone.log
+# PASS home frame      130560 active pixels
+# PASS bird frame      130560 active pixels
+# PASS flight frame      130560 active pixels
+# PASS tools frame      130560 active pixels
+# PASS settings frame      130560 active pixels
+# PASS watch frame      130560 active pixels
+# Errors: 0, Warnings: 0
+tb_video.log
+# PASS missing VIDEO.BIN, rendered text, pressing KEY3
+# PASS address mode byte=0
+# PASS SPI, FAT32, 7 full scans, rotation, pause, frame cadence and EOF loop
+# Errors: 0, Warnings: 0
+tb_wall_clock.log
+# PASS RTC I2C, midnight, resync, edit, save, cancel, repeat, both swipes, multitouch, watch, video
+# Errors: 0, Warnings: 0

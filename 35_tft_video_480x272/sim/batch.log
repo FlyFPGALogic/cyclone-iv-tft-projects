@@ -1,0 +1,33 @@
+# ** Note: (vsim-220) 'D:/quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -batch -l batch.log -do "run -all; quit -f" work.tb_video 
+# Start time: 11:07:26 on Dec 16,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Note: (vopt-220) 'D:/quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.tb_video(fast)
+# 
+# run -all
+# PASS missing VIDEO.BIN, rendered text, pressing KEY3
+# swap           1 at 82.004 ms, sectors=         79
+# swap           2 at 115.371 ms, sectors=        133
+# swap           3 at 148.738 ms, sectors=        188
+# PASS address mode byte=0
+# PASS SPI, FAT32, 5 full scans, frame cadence and EOF loop
+# ** Note: $finish    : tb_video.sv(185)
+#    Time: 164599539008 ps  Iteration: 1  Instance: /tb_video
+# End time: 11:07:57 on Dec 16,2026, Elapsed time: 0:00:31
+# Errors: 0, Warnings: 0

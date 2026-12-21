@@ -1,0 +1,3 @@
+PASS: hardware TFT output 150 scans sampled, all 130560 pixels/scan, CRC32 matched
+Byte addressing: True frame range 119 405 distinct CRCs 150
+Elapsed 9.535 s, scan rate 59.990 Hz, frame rate 29.995 fps

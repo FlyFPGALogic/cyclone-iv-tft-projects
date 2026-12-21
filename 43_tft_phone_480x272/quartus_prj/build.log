@@ -1,0 +1,1247 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Info: *******************************************************************
+Info: Running Quartus Prime Shell
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Thu Dec 17 20:58:25 2026
+Info: Command: quartus_sh --flow compile phone
+Info: Quartus(args): compile phone
+Info: Project Name = C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/phone
+Info: Revision Name = phone
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Thu Dec 17 20:58:25 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off phone -c phone
+Info (16303): Aggressive Area optimization mode selected -- logic area will be prioritized at the potential cost of reduced timing performance
+Info (20032): Parallel compilation is enabled and will use up to 4 processors
+Info (12021): Found 1 design units, including 1 entities, in source file ip_core/clk_gen/clk_gen.v
+    Info (12023): Found entity 1: clk_gen File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/ip_core/clk_gen/clk_gen.v Line: 39
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/pcf8563_bus.v
+    Info (12023): Found entity 1: pcf8563_bus File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/pcf8563_bus.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/tft_ctrl.v
+    Info (12023): Found entity 1: tft_ctrl File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/tft_ctrl.v Line: 20
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/touch_bus.v
+    Info (12023): Found entity 1: touch_bus File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/touch_bus.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/touch_panel.v
+    Info (12023): Found entity 1: touch_panel File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/touch_panel.v Line: 2
+Info (12021): Found 2 design units, including 2 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/wall_clock.v
+    Info (12023): Found entity 1: wall_clock File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/wall_clock.v Line: 2
+    Info (12023): Found entity 2: clock_key File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/wall_clock.v Line: 277
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/desktop.sv
+    Info (12023): Found entity 1: desktop File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/display.sv
+    Info (12023): Found entity 1: display File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 1
+Info (12021): Found 2 design units, including 2 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/fat_video.sv
+    Info (12023): Found entity 1: fat_video File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/fat_video.sv Line: 3
+    Info (12023): Found entity 2: run_decoder File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/fat_video.sv Line: 204
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/switch_image.sv
+    Info (12023): Found entity 1: switch_image File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/switch_image.sv Line: 3
+Info (12021): Found 2 design units, including 2 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/navigation.sv
+    Info (12023): Found entity 1: navigation File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/navigation.sv Line: 3
+    Info (12023): Found entity 2: stopwatch File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/navigation.sv Line: 141
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/idle_control.sv
+    Info (12023): Found entity 1: idle_control File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/idle_control.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/clock_restore.sv
+    Info (12023): Found entity 1: clock_restore File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/clock_restore.sv Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/phone.sv
+    Info (12023): Found entity 1: phone File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/player.sv
+    Info (12023): Found entity 1: player File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/player.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/sd_spi.sv
+    Info (12023): Found entity 1: sd_spi File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/sd_spi.sv Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/status_text.sv
+    Info (12023): Found entity 1: status_text File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/status_text.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/scan_probe.sv
+    Info (12023): Found entity 1: scan_probe File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/scan_probe.sv Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/43_tft_phone_480x272/rtl/standby_clock.v
+    Info (12023): Found entity 1: standby_clock File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/standby_clock.v Line: 2
+Info (12127): Elaborating entity "phone" for the top level hierarchy
+Info (12128): Elaborating entity "clk_gen" for hierarchy "clk_gen:pll" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 11
+Info (12128): Elaborating entity "altpll" for hierarchy "clk_gen:pll|altpll:altpll_component" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/ip_core/clk_gen/clk_gen.v Line: 103
+Info (12130): Elaborated megafunction instantiation "clk_gen:pll|altpll:altpll_component" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/ip_core/clk_gen/clk_gen.v Line: 103
+Info (12133): Instantiated megafunction "clk_gen:pll|altpll:altpll_component" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/ip_core/clk_gen/clk_gen.v Line: 103
+    Info (12134): Parameter "bandwidth_type" = "AUTO"
+    Info (12134): Parameter "clk0_divide_by" = "50"
+    Info (12134): Parameter "clk0_duty_cycle" = "50"
+    Info (12134): Parameter "clk0_multiply_by" = "9"
+    Info (12134): Parameter "clk0_phase_shift" = "0"
+    Info (12134): Parameter "compensate_clock" = "CLK0"
+    Info (12134): Parameter "inclk0_input_frequency" = "20000"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "lpm_hint" = "CBX_MODULE_PREFIX=clk_gen"
+    Info (12134): Parameter "lpm_type" = "altpll"
+    Info (12134): Parameter "operation_mode" = "NORMAL"
+    Info (12134): Parameter "pll_type" = "AUTO"
+    Info (12134): Parameter "port_activeclock" = "PORT_UNUSED"
+    Info (12134): Parameter "port_areset" = "PORT_USED"
+    Info (12134): Parameter "port_clkbad0" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkbad1" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkloss" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkswitch" = "PORT_UNUSED"
+    Info (12134): Parameter "port_configupdate" = "PORT_UNUSED"
+    Info (12134): Parameter "port_fbin" = "PORT_UNUSED"
+    Info (12134): Parameter "port_inclk0" = "PORT_USED"
+    Info (12134): Parameter "port_inclk1" = "PORT_UNUSED"
+    Info (12134): Parameter "port_locked" = "PORT_USED"
+    Info (12134): Parameter "port_pfdena" = "PORT_UNUSED"
+    Info (12134): Parameter "port_phasecounterselect" = "PORT_UNUSED"
+    Info (12134): Parameter "port_phasedone" = "PORT_UNUSED"
+    Info (12134): Parameter "port_phasestep" = "PORT_UNUSED"
+    Info (12134): Parameter "port_phaseupdown" = "PORT_UNUSED"
+    Info (12134): Parameter "port_pllena" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scanaclr" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scanclk" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scanclkena" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scandata" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scandataout" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scandone" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scanread" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scanwrite" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clk0" = "PORT_USED"
+    Info (12134): Parameter "port_clk1" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clk2" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clk3" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clk4" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clk5" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena0" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena1" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena2" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena3" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena4" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena5" = "PORT_UNUSED"
+    Info (12134): Parameter "port_extclk0" = "PORT_UNUSED"
+    Info (12134): Parameter "port_extclk1" = "PORT_UNUSED"
+    Info (12134): Parameter "port_extclk2" = "PORT_UNUSED"
+    Info (12134): Parameter "port_extclk3" = "PORT_UNUSED"
+    Info (12134): Parameter "self_reset_on_loss_lock" = "OFF"
+    Info (12134): Parameter "width_clock" = "5"
+Info (12021): Found 1 design units, including 1 entities, in source file db/clk_gen_altpll.v
+    Info (12023): Found entity 1: clk_gen_altpll File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/clk_gen_altpll.v Line: 31
+Info (12128): Elaborating entity "clk_gen_altpll" for hierarchy "clk_gen:pll|altpll:altpll_component|clk_gen_altpll:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altpll.tdf Line: 898
+Info (12128): Elaborating entity "touch_panel" for hierarchy "touch_panel:panel" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 34
+Info (12128): Elaborating entity "touch_bus" for hierarchy "touch_panel:panel|touch_bus:bus" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/touch_panel.v Line: 31
+Info (10264): Verilog HDL Case Statement information at touch_bus.v(72): all case item expressions in this case statement are onehot File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/touch_bus.v Line: 72
+Info (12128): Elaborating entity "clock_key" for hierarchy "clock_key:buttons[0].button" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 38
+Info (12128): Elaborating entity "stopwatch" for hierarchy "stopwatch:watch" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 41
+Info (12128): Elaborating entity "idle_control" for hierarchy "idle_control:idle" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 47
+Info (12128): Elaborating entity "wall_clock" for hierarchy "wall_clock:rtc" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 49
+Info (12128): Elaborating entity "pcf8563_bus" for hierarchy "wall_clock:rtc|pcf8563_bus:bus" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/wall_clock.v Line: 203
+Info (10264): Verilog HDL Case Statement information at pcf8563_bus.v(80): all case item expressions in this case statement are onehot File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/pcf8563_bus.v Line: 80
+Info (12128): Elaborating entity "navigation" for hierarchy "navigation:nav" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 50
+Info (12128): Elaborating entity "standby_clock" for hierarchy "standby_clock:face" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 64
+Info (12128): Elaborating entity "switch_image" for hierarchy "switch_image:launcher" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 70
+Info (10264): Verilog HDL Case Statement information at switch_image.sv(13): all case item expressions in this case statement are onehot File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/switch_image.sv Line: 13
+Info (12128): Elaborating entity "altremote_update" for hierarchy "switch_image:launcher|altremote_update:updater" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/switch_image.sv Line: 26
+Info (12130): Elaborated megafunction instantiation "switch_image:launcher|altremote_update:updater" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/switch_image.sv Line: 26
+Info (12133): Instantiated megafunction "switch_image:launcher|altremote_update:updater" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/switch_image.sv Line: 26
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "operation_mode" = "active_serial_remote"
+    Info (12134): Parameter "in_data_width" = "24"
+    Info (12134): Parameter "out_data_width" = "29"
+    Info (12134): Parameter "check_app_pof" = "false"
+Warning (287013): Variable or input pin "check_busy_dffe0" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/rmtupdt_pip.tdf Line: 43
+Info (12021): Found 1 design units, including 1 entities, in source file db/rmtupdt_pip.tdf
+    Info (12023): Found entity 1: rmtupdt_pip File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/rmtupdt_pip.tdf Line: 31
+Info (12128): Elaborating entity "rmtupdt_pip" for hierarchy "switch_image:launcher|altremote_update:updater|rmtupdt_pip:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altremote_update.tdf Line: 72
+Info (12021): Found 1 design units, including 1 entities, in source file db/cntr_acf.tdf
+    Info (12023): Found entity 1: cntr_acf File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/cntr_acf.tdf Line: 26
+Info (12128): Elaborating entity "cntr_acf" for hierarchy "switch_image:launcher|altremote_update:updater|rmtupdt_pip:auto_generated|cntr_acf:cntr5" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/rmtupdt_pip.tdf Line: 67
+Info (12021): Found 1 design units, including 1 entities, in source file db/cntr_9cf.tdf
+    Info (12023): Found entity 1: cntr_9cf File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/cntr_9cf.tdf Line: 26
+Info (12128): Elaborating entity "cntr_9cf" for hierarchy "switch_image:launcher|altremote_update:updater|rmtupdt_pip:auto_generated|cntr_9cf:cntr6" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/rmtupdt_pip.tdf Line: 68
+Info (12128): Elaborating entity "player" for hierarchy "player:movie" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 75
+Info (12128): Elaborating entity "sd_spi" for hierarchy "player:movie|sd_spi:card" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/player.sv Line: 46
+Info (10264): Verilog HDL Case Statement information at sd_spi.sv(73): all case item expressions in this case statement are onehot File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/sd_spi.sv Line: 73
+Info (12128): Elaborating entity "fat_video" for hierarchy "player:movie|fat_video:reader" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/player.sv Line: 50
+Info (10264): Verilog HDL Case Statement information at fat_video.sv(66): all case item expressions in this case statement are onehot File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/fat_video.sv Line: 66
+Info (10264): Verilog HDL Case Statement information at fat_video.sv(59): all case item expressions in this case statement are onehot File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/fat_video.sv Line: 59
+Info (12128): Elaborating entity "run_decoder" for hierarchy "player:movie|fat_video:reader|run_decoder:decoder" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/fat_video.sv Line: 38
+Info (12128): Elaborating entity "clock_restore" for hierarchy "player:movie|clock_restore:restore" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/player.sv Line: 56
+Info (12128): Elaborating entity "display" for hierarchy "player:movie|display:screen" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/player.sv Line: 63
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[0].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[0].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[0].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot00.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_6pg1.tdf
+    Info (12023): Found entity 1: altsyncram_6pg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_6pg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_6pg1" for hierarchy "player:movie|display:screen|altsyncram:banks[0].ram|altsyncram_6pg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_6pg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[1].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[1].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[1].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot01.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_7pg1.tdf
+    Info (12023): Found entity 1: altsyncram_7pg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_7pg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_7pg1" for hierarchy "player:movie|display:screen|altsyncram:banks[1].ram|altsyncram_7pg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_7pg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[2].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[2].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[2].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot02.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_8pg1.tdf
+    Info (12023): Found entity 1: altsyncram_8pg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_8pg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_8pg1" for hierarchy "player:movie|display:screen|altsyncram:banks[2].ram|altsyncram_8pg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_8pg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[3].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[3].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[3].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot03.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_9pg1.tdf
+    Info (12023): Found entity 1: altsyncram_9pg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_9pg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_9pg1" for hierarchy "player:movie|display:screen|altsyncram:banks[3].ram|altsyncram_9pg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_9pg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[4].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[4].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[4].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot04.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_apg1.tdf
+    Info (12023): Found entity 1: altsyncram_apg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_apg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_apg1" for hierarchy "player:movie|display:screen|altsyncram:banks[4].ram|altsyncram_apg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_apg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[5].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[5].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[5].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot05.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_bpg1.tdf
+    Info (12023): Found entity 1: altsyncram_bpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_bpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_bpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[5].ram|altsyncram_bpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_bpg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[6].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[6].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[6].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot06.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_cpg1.tdf
+    Info (12023): Found entity 1: altsyncram_cpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_cpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_cpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[6].ram|altsyncram_cpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_cpg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[7].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[7].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[7].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot07.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_dpg1.tdf
+    Info (12023): Found entity 1: altsyncram_dpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_dpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_dpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[7].ram|altsyncram_dpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_dpg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[8].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[8].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[8].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot08.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_epg1.tdf
+    Info (12023): Found entity 1: altsyncram_epg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_epg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_epg1" for hierarchy "player:movie|display:screen|altsyncram:banks[8].ram|altsyncram_epg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_epg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[9].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[9].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[9].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot09.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_fpg1.tdf
+    Info (12023): Found entity 1: altsyncram_fpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_fpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_fpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[9].ram|altsyncram_fpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_fpg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[10].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[10].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[10].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot10.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_gpg1.tdf
+    Info (12023): Found entity 1: altsyncram_gpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_gpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_gpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[10].ram|altsyncram_gpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_gpg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[11].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[11].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[11].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot11.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_hpg1.tdf
+    Info (12023): Found entity 1: altsyncram_hpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_hpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_hpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[11].ram|altsyncram_hpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_hpg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[12].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[12].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[12].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot12.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_ipg1.tdf
+    Info (12023): Found entity 1: altsyncram_ipg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_ipg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_ipg1" for hierarchy "player:movie|display:screen|altsyncram:banks[12].ram|altsyncram_ipg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_ipg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[13].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[13].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[13].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot13.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_jpg1.tdf
+    Info (12023): Found entity 1: altsyncram_jpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_jpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_jpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[13].ram|altsyncram_jpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_jpg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[14].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[14].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[14].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot14.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_kpg1.tdf
+    Info (12023): Found entity 1: altsyncram_kpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_kpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_kpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[14].ram|altsyncram_kpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_kpg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[15].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[15].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[15].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot15.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_lpg1.tdf
+    Info (12023): Found entity 1: altsyncram_lpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_lpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_lpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[15].ram|altsyncram_lpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_lpg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[16].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[16].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[16].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot16.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_mpg1.tdf
+    Info (12023): Found entity 1: altsyncram_mpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_mpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_mpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[16].ram|altsyncram_mpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_mpg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[17].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[17].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[17].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot17.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_npg1.tdf
+    Info (12023): Found entity 1: altsyncram_npg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_npg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_npg1" for hierarchy "player:movie|display:screen|altsyncram:banks[17].ram|altsyncram_npg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_npg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[18].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[18].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[18].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot18.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_opg1.tdf
+    Info (12023): Found entity 1: altsyncram_opg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_opg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_opg1" for hierarchy "player:movie|display:screen|altsyncram:banks[18].ram|altsyncram_opg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_opg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[19].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[19].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[19].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot19.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_ppg1.tdf
+    Info (12023): Found entity 1: altsyncram_ppg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_ppg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_ppg1" for hierarchy "player:movie|display:screen|altsyncram:banks[19].ram|altsyncram_ppg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_ppg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[20].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[20].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[20].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot20.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_qpg1.tdf
+    Info (12023): Found entity 1: altsyncram_qpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_qpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_qpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[20].ram|altsyncram_qpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_qpg1.tdf Line: 35
+Info (12128): Elaborating entity "altsyncram" for hierarchy "player:movie|display:screen|altsyncram:banks[21].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|altsyncram:banks[21].ram" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+Info (12133): Instantiated megafunction "player:movie|display:screen|altsyncram:banks[21].ram" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 106
+    Info (12134): Parameter "operation_mode" = "DUAL_PORT"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "width_a" = "9"
+    Info (12134): Parameter "width_b" = "9"
+    Info (12134): Parameter "widthad_a" = "10"
+    Info (12134): Parameter "widthad_b" = "10"
+    Info (12134): Parameter "numwords_a" = "1024"
+    Info (12134): Parameter "numwords_b" = "1024"
+    Info (12134): Parameter "width_byteena_a" = "1"
+    Info (12134): Parameter "address_reg_b" = "CLOCK1"
+    Info (12134): Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info (12134): Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info (12134): Parameter "power_up_uninitialized" = "FALSE"
+    Info (12134): Parameter "ram_block_type" = "M9K"
+    Info (12134): Parameter "init_file" = "boot21.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_rpg1.tdf
+    Info (12023): Found entity 1: altsyncram_rpg1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_rpg1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_rpg1" for hierarchy "player:movie|display:screen|altsyncram:banks[21].ram|altsyncram_rpg1:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (287013): Variable or input pin "data_b" is defined but never used. File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_rpg1.tdf Line: 35
+Info (12128): Elaborating entity "status_text" for hierarchy "player:movie|display:screen|status_text:status" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 177
+Warning (10030): Net "glyph.data_a" at status_text.sv(240) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/status_text.sv Line: 240
+Warning (10030): Net "glyph.waddr_a" at status_text.sv(240) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/status_text.sv Line: 240
+Warning (10030): Net "glyph.we_a" at status_text.sv(240) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/status_text.sv Line: 240
+Info (12128): Elaborating entity "desktop" for hierarchy "desktop:ui" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 82
+Warning (10230): Verilog HDL assignment warning at desktop.sv(26): truncated value with size 32 to match size of target (2) File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 26
+Warning (10030): Net "alps.data_a" at desktop.sv(33) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 33
+Warning (10030): Net "alps.waddr_a" at desktop.sv(33) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 33
+Warning (10030): Net "icons.data_a" at desktop.sv(33) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 33
+Warning (10030): Net "icons.waddr_a" at desktop.sv(33) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 33
+Warning (10030): Net "pal.data_a" at desktop.sv(34) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 34
+Warning (10030): Net "pal.waddr_a" at desktop.sv(34) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 34
+Warning (10030): Net "glyphs.data_a" at desktop.sv(35) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 35
+Warning (10030): Net "glyphs.waddr_a" at desktop.sv(35) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 35
+Warning (10030): Net "alps.we_a" at desktop.sv(33) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 33
+Warning (10030): Net "icons.we_a" at desktop.sv(33) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 33
+Warning (10030): Net "pal.we_a" at desktop.sv(34) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 34
+Warning (10030): Net "glyphs.we_a" at desktop.sv(35) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 35
+Info (12128): Elaborating entity "scan_probe" for hierarchy "scan_probe:probe" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 84
+Info (12128): Elaborating entity "sld_virtual_jtag" for hierarchy "scan_probe:probe|sld_virtual_jtag:probe" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/scan_probe.sv Line: 39
+Info (12130): Elaborated megafunction instantiation "scan_probe:probe|sld_virtual_jtag:probe" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/scan_probe.sv Line: 39
+Info (12133): Instantiated megafunction "scan_probe:probe|sld_virtual_jtag:probe" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/scan_probe.sv Line: 39
+    Info (12134): Parameter "sld_auto_instance_index" = "NO"
+    Info (12134): Parameter "sld_instance_index" = "0"
+    Info (12134): Parameter "sld_ir_width" = "2"
+Info (12128): Elaborating entity "sld_virtual_jtag_basic" for hierarchy "scan_probe:probe|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag.v Line: 152
+Info (12131): Elaborated megafunction instantiation "scan_probe:probe|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst", which is child of megafunction instantiation "scan_probe:probe|sld_virtual_jtag:probe" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag.v Line: 152
+Info (12128): Elaborating entity "sld_virtual_jtag_impl" for hierarchy "scan_probe:probe|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag_basic.v Line: 152
+Info (12131): Elaborated megafunction instantiation "scan_probe:probe|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst", which is child of megafunction instantiation "scan_probe:probe|sld_virtual_jtag:probe" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag_basic.v Line: 152
+Info (12128): Elaborating entity "sld_jtag_endpoint_adapter" for hierarchy "scan_probe:probe|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst|sld_jtag_endpoint_adapter:jtag_signal_adapter" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag_basic.v Line: 415
+Info (12128): Elaborating entity "sld_jtag_endpoint_adapter_impl" for hierarchy "scan_probe:probe|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst|sld_jtag_endpoint_adapter:jtag_signal_adapter|sld_jtag_endpoint_adapter_impl:sld_jtag_endpoint_adapter_impl_inst" File: d:/quartus/quartus/libraries/megafunctions/sld_jtag_endpoint_adapter.vhd Line: 232
+Info (12128): Elaborating entity "tft_ctrl" for hierarchy "tft_ctrl:lcd" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 98
+Info (11170): Starting IP generation for the debug fabric: alt_sld_fab.
+Info (11172): 2026.12.17.20:58:36 Progress: Loading sldfc8e01cd/alt_sld_fab_wrapper_hw.tcl
+Info (11172): Alt_sld_fab.alt_sld_fab: SLD fabric agents which did not specify prefer_host were connected to JTAG
+Info (11172): Alt_sld_fab: Generating "alt_sld_fab" for QUARTUS_SYNTH
+Info (11172): Alt_sld_fab: "alt_sld_fab" instantiated alt_sld_fab "alt_sld_fab"
+Info (11172): Presplit: "alt_sld_fab" instantiated altera_super_splitter "presplit"
+Info (11172): Splitter: "alt_sld_fab" instantiated altera_sld_splitter "splitter"
+Info (11172): Sldfabric: "alt_sld_fab" instantiated altera_sld_jtag_hub "sldfabric"
+Info (11172): Ident: "alt_sld_fab" instantiated altera_connection_identification_hub "ident"
+Info (11172): Alt_sld_fab: Done "alt_sld_fab" with 6 modules, 6 files
+Info (11171): Finished IP generation for the debug fabric: alt_sld_fab.
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sldfc8e01cd/alt_sld_fab.v
+    Info (12023): Found entity 1: alt_sld_fab File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/ip/sldfc8e01cd/alt_sld_fab.v Line: 9
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sldfc8e01cd/submodules/alt_sld_fab_alt_sld_fab.v
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/ip/sldfc8e01cd/submodules/alt_sld_fab_alt_sld_fab.v Line: 9
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sldfc8e01cd/submodules/alt_sld_fab_alt_sld_fab_ident.sv
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_ident File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/ip/sldfc8e01cd/submodules/alt_sld_fab_alt_sld_fab_ident.sv Line: 33
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sldfc8e01cd/submodules/alt_sld_fab_alt_sld_fab_presplit.sv
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_presplit File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/ip/sldfc8e01cd/submodules/alt_sld_fab_alt_sld_fab_presplit.sv Line: 3
+Info (12021): Found 2 design units, including 1 entities, in source file db/ip/sldfc8e01cd/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd
+    Info (12022): Found design unit 1: alt_sld_fab_alt_sld_fab_sldfabric-rtl File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/ip/sldfc8e01cd/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd Line: 102
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_sldfabric File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/ip/sldfc8e01cd/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd Line: 11
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sldfc8e01cd/submodules/alt_sld_fab_alt_sld_fab_splitter.sv
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_splitter File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/ip/sldfc8e01cd/submodules/alt_sld_fab_alt_sld_fab_splitter.sv Line: 3
+Info (276014): Found 1 instances of uninferred RAM logic
+    Info (276004): RAM logic "desktop:ui|pal" is uninferred due to inappropriate RAM size File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/desktop.sv Line: 34
+Info (19000): Inferred 4 megafunctions from design logic
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "desktop:ui|glyphs_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to ROM
+        Info (286033): Parameter WIDTH_A set to 16
+        Info (286033): Parameter WIDTHAD_A set to 11
+        Info (286033): Parameter NUMWORDS_A set to 1568
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter INIT_FILE set to db/phone.ram3_desktop_65ed0048.hdl.mif
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "desktop:ui|icons_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to ROM
+        Info (286033): Parameter WIDTH_A set to 4
+        Info (286033): Parameter WIDTHAD_A set to 13
+        Info (286033): Parameter NUMWORDS_A set to 7168
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter INIT_FILE set to db/phone.ram2_desktop_65ed0048.hdl.mif
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "player:movie|display:screen|status_text:status|glyph_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to ROM
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 11
+        Info (286033): Parameter NUMWORDS_A set to 2048
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter RAM_BLOCK_TYPE set to M9K
+        Info (286033): Parameter INIT_FILE set to db/phone.ram0_status_text_5b4a34f.hdl.mif
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "desktop:ui|alps_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to ROM
+        Info (286033): Parameter WIDTH_A set to 4
+        Info (286033): Parameter WIDTHAD_A set to 14
+        Info (286033): Parameter NUMWORDS_A set to 10200
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter INIT_FILE set to db/phone.ram0_desktop_65ed0048.hdl.mif
+Info (278001): Inferred 8 megafunctions from design logic
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "Mult0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 93
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "wall_clock:rtc|Mod0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/wall_clock.v Line: 123
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "player:movie|display:screen|Mult2" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 37
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "player:movie|display:screen|Mult0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 29
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "standby_clock:face|Mod0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/standby_clock.v Line: 105
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "player:movie|fat_video:reader|Mult0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/fat_video.sv Line: 29
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "player:movie|display:screen|Mult1" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 29
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "standby_clock:face|Mult0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/standby_clock.v Line: 122
+Info (12130): Elaborated megafunction instantiation "desktop:ui|altsyncram:glyphs_rtl_0"
+Info (12133): Instantiated megafunction "desktop:ui|altsyncram:glyphs_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "ROM"
+    Info (12134): Parameter "WIDTH_A" = "16"
+    Info (12134): Parameter "WIDTHAD_A" = "11"
+    Info (12134): Parameter "NUMWORDS_A" = "1568"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "INIT_FILE" = "db/phone.ram3_desktop_65ed0048.hdl.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_dr61.tdf
+    Info (12023): Found entity 1: altsyncram_dr61 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_dr61.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "desktop:ui|altsyncram:icons_rtl_0"
+Info (12133): Instantiated megafunction "desktop:ui|altsyncram:icons_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "ROM"
+    Info (12134): Parameter "WIDTH_A" = "4"
+    Info (12134): Parameter "WIDTHAD_A" = "13"
+    Info (12134): Parameter "NUMWORDS_A" = "7168"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "INIT_FILE" = "db/phone.ram2_desktop_65ed0048.hdl.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_tp61.tdf
+    Info (12023): Found entity 1: altsyncram_tp61 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_tp61.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|status_text:status|altsyncram:glyph_rtl_0"
+Info (12133): Instantiated megafunction "player:movie|display:screen|status_text:status|altsyncram:glyph_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "ROM"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "11"
+    Info (12134): Parameter "NUMWORDS_A" = "2048"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "RAM_BLOCK_TYPE" = "M9K"
+    Info (12134): Parameter "INIT_FILE" = "db/phone.ram0_status_text_5b4a34f.hdl.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_p391.tdf
+    Info (12023): Found entity 1: altsyncram_p391 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_p391.tdf Line: 28
+Warning (127007): Memory Initialization File or Hexadecimal (Intel-Format) File "C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/phone.ram0_status_text_5b4a34f.hdl.mif" contains "don't care" values -- overwriting them with 0s File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Warning (127007): Memory Initialization File or Hexadecimal (Intel-Format) File "C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/phone.ram0_status_text_5b4a34f.hdl.mif" contains "don't care" values -- overwriting them with 0s File: d:/quartus/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Info (12130): Elaborated megafunction instantiation "desktop:ui|altsyncram:alps_rtl_0"
+Info (12133): Instantiated megafunction "desktop:ui|altsyncram:alps_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "ROM"
+    Info (12134): Parameter "WIDTH_A" = "4"
+    Info (12134): Parameter "WIDTHAD_A" = "14"
+    Info (12134): Parameter "NUMWORDS_A" = "10200"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "INIT_FILE" = "db/phone.ram0_desktop_65ed0048.hdl.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_pq61.tdf
+    Info (12023): Found entity 1: altsyncram_pq61 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/altsyncram_pq61.tdf Line: 32
+Info (12021): Found 1 design units, including 1 entities, in source file db/decode_c8a.tdf
+    Info (12023): Found entity 1: decode_c8a File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/decode_c8a.tdf Line: 23
+Info (12021): Found 1 design units, including 1 entities, in source file db/mux_vmb.tdf
+    Info (12023): Found entity 1: mux_vmb File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/mux_vmb.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "lpm_mult:Mult0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 93
+Info (12133): Instantiated megafunction "lpm_mult:Mult0" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 93
+    Info (12134): Parameter "LPM_WIDTHA" = "3"
+    Info (12134): Parameter "LPM_WIDTHB" = "11"
+    Info (12134): Parameter "LPM_WIDTHP" = "14"
+    Info (12134): Parameter "LPM_WIDTHR" = "14"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "YES"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "6"
+Info (12131): Elaborated megafunction instantiation "lpm_mult:Mult0|multcore:mult_core", which is child of megafunction instantiation "lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/lpm_mult.tdf Line: 309
+Info (12131): Elaborated megafunction instantiation "lpm_mult:Mult0|multcore:mult_core|mpar_add:padder", which is child of megafunction instantiation "lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/multcore.tdf Line: 229
+Info (12131): Elaborated megafunction instantiation "lpm_mult:Mult0|altshift:external_latency_ffs", which is child of megafunction instantiation "lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/lpm_mult.tdf Line: 352
+Info (12130): Elaborated megafunction instantiation "wall_clock:rtc|lpm_divide:Mod0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/wall_clock.v Line: 123
+Info (12133): Instantiated megafunction "wall_clock:rtc|lpm_divide:Mod0" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/wall_clock.v Line: 123
+    Info (12134): Parameter "LPM_WIDTHN" = "8"
+    Info (12134): Parameter "LPM_WIDTHD" = "3"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_l9m.tdf
+    Info (12023): Found entity 1: lpm_divide_l9m File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/lpm_divide_l9m.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_akh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_akh File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/sign_div_unsign_akh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_84f.tdf
+    Info (12023): Found entity 1: alt_u_div_84f File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/alt_u_div_84f.tdf Line: 27
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_7pc.tdf
+    Info (12023): Found entity 1: add_sub_7pc File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/add_sub_7pc.tdf Line: 23
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_8pc.tdf
+    Info (12023): Found entity 1: add_sub_8pc File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/add_sub_8pc.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 37
+Info (12133): Instantiated megafunction "player:movie|display:screen|lpm_mult:Mult2" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 37
+    Info (12134): Parameter "LPM_WIDTHA" = "9"
+    Info (12134): Parameter "LPM_WIDTHB" = "10"
+    Info (12134): Parameter "LPM_WIDTHP" = "19"
+    Info (12134): Parameter "LPM_WIDTHR" = "19"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "YES"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "6"
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2|multcore:mult_core", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2" File: d:/quartus/quartus/libraries/megafunctions/lpm_mult.tdf Line: 309
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2|multcore:mult_core|mpar_add:padder", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2" File: d:/quartus/quartus/libraries/megafunctions/multcore.tdf Line: 229
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2" File: d:/quartus/quartus/libraries/megafunctions/mpar_add.tdf Line: 78
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_ngh.tdf
+    Info (12023): Found entity 1: add_sub_ngh File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/add_sub_ngh.tdf Line: 23
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2" File: d:/quartus/quartus/libraries/megafunctions/mpar_add.tdf Line: 138
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add|lpm_add_sub:adder[0]", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2" File: d:/quartus/quartus/libraries/megafunctions/mpar_add.tdf Line: 78
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_rgh.tdf
+    Info (12023): Found entity 1: add_sub_rgh File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/add_sub_rgh.tdf Line: 23
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2|altshift:external_latency_ffs", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult2" File: d:/quartus/quartus/libraries/megafunctions/lpm_mult.tdf Line: 352
+Info (12130): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 29
+Info (12133): Instantiated megafunction "player:movie|display:screen|lpm_mult:Mult0" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/display.sv Line: 29
+    Info (12134): Parameter "LPM_WIDTHA" = "9"
+    Info (12134): Parameter "LPM_WIDTHB" = "17"
+    Info (12134): Parameter "LPM_WIDTHP" = "26"
+    Info (12134): Parameter "LPM_WIDTHR" = "26"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "YES"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0|multcore:mult_core", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/lpm_mult.tdf Line: 309
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/multcore.tdf Line: 229
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/mpar_add.tdf Line: 78
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_lgh.tdf
+    Info (12023): Found entity 1: add_sub_lgh File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/add_sub_lgh.tdf Line: 23
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/mpar_add.tdf Line: 138
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add|lpm_add_sub:adder[0]", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/mpar_add.tdf Line: 78
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_pgh.tdf
+    Info (12023): Found entity 1: add_sub_pgh File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/add_sub_pgh.tdf Line: 23
+Info (12131): Elaborated megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0|altshift:external_latency_ffs", which is child of megafunction instantiation "player:movie|display:screen|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/lpm_mult.tdf Line: 352
+Info (12130): Elaborated megafunction instantiation "standby_clock:face|lpm_divide:Mod0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/standby_clock.v Line: 105
+Info (12133): Instantiated megafunction "standby_clock:face|lpm_divide:Mod0" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/standby_clock.v Line: 105
+    Info (12134): Parameter "LPM_WIDTHN" = "8"
+    Info (12134): Parameter "LPM_WIDTHD" = "3"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12130): Elaborated megafunction instantiation "player:movie|fat_video:reader|lpm_mult:Mult0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/fat_video.sv Line: 29
+Info (12133): Instantiated megafunction "player:movie|fat_video:reader|lpm_mult:Mult0" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/fat_video.sv Line: 29
+    Info (12134): Parameter "LPM_WIDTHA" = "32"
+    Info (12134): Parameter "LPM_WIDTHB" = "8"
+    Info (12134): Parameter "LPM_WIDTHP" = "40"
+    Info (12134): Parameter "LPM_WIDTHR" = "40"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_kbt.tdf
+    Info (12023): Found entity 1: mult_kbt File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/mult_kbt.tdf Line: 31
+Info (12130): Elaborated megafunction instantiation "standby_clock:face|lpm_mult:Mult0" File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/standby_clock.v Line: 122
+Info (12133): Instantiated megafunction "standby_clock:face|lpm_mult:Mult0" with the following parameter: File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/standby_clock.v Line: 122
+    Info (12134): Parameter "LPM_WIDTHA" = "6"
+    Info (12134): Parameter "LPM_WIDTHB" = "6"
+    Info (12134): Parameter "LPM_WIDTHP" = "12"
+    Info (12134): Parameter "LPM_WIDTHR" = "12"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "YES"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12131): Elaborated megafunction instantiation "standby_clock:face|lpm_mult:Mult0|multcore:mult_core", which is child of megafunction instantiation "standby_clock:face|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/lpm_mult.tdf Line: 309
+Info (12131): Elaborated megafunction instantiation "standby_clock:face|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder", which is child of megafunction instantiation "standby_clock:face|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/multcore.tdf Line: 229
+Info (12131): Elaborated megafunction instantiation "standby_clock:face|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]", which is child of megafunction instantiation "standby_clock:face|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/mpar_add.tdf Line: 78
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_jgh.tdf
+    Info (12023): Found entity 1: add_sub_jgh File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/add_sub_jgh.tdf Line: 23
+Info (12131): Elaborated megafunction instantiation "standby_clock:face|lpm_mult:Mult0|altshift:external_latency_ffs", which is child of megafunction instantiation "standby_clock:face|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/lpm_mult.tdf Line: 352
+Warning (12241): 1 hierarchies have connectivity warnings - see the Connectivity Checks report folder
+Info (17010): WYSIWYG ASMI primitives converted to equivalent logic
+    Info (17011): WYSIWYG SPI primitive "player:movie|clock_restore:restore|miso" converted to equivalent logic File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/clock_restore.sv Line: 26
+Info (13014): Ignored 36 buffer(s)
+    Info (13019): Ignored 36 SOFT buffer(s)
+Info (13000): Registers with preset signals will power-up high File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/sd_spi.sv Line: 6
+Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
+Info (286031): Timing-Driven Synthesis is running on partition "Top"
+Info (17049): 23 registers lost all their fanouts during netlist optimizations.
+Info (13000): Registers with preset signals will power-up high File: d:/quartus/quartus/libraries/megafunctions/sld_jtag_hub.vhd Line: 386
+Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
+Info (286031): Timing-Driven Synthesis is running on partition "sld_hub:auto_hub"
+Info (144001): Generated suppressed messages file C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/output_files/phone.map.smsg
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 1 node(s), including 0 DDIO, 1 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 8887 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 11 input pins
+    Info (21059): Implemented 31 output pins
+    Info (21060): Implemented 3 bidirectional pins
+    Info (21061): Implemented 8601 logic cells
+    Info (21064): Implemented 234 RAM segments
+    Info (21065): Implemented 1 PLLs
+    Info (21062): Implemented 4 DSP elements
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 42 warnings
+    Info: Peak virtual memory: 4991 megabytes
+    Info: Processing ended: Thu Dec 17 20:59:00 2026
+    Info: Elapsed time: 00:00:35
+    Info: Total CPU time (on all processors): 00:00:45
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Thu Dec 17 20:59:01 2026
+Info: Command: quartus_fit --read_settings_files=off --write_settings_files=off phone -c phone
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = phone
+Info: Revision = phone
+Info (16303): Aggressive Area optimization mode selected -- logic area will be prioritized at the potential cost of reduced timing performance
+Info (20032): Parallel compilation is enabled and will use up to 4 processors
+Info (119006): Selected device EP4CE10F17C8 for design "phone"
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (15535): Implemented PLL "clk_gen:pll|altpll:altpll_component|clk_gen_altpll:auto_generated|pll1" as Cyclone IV E PLL type File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/clk_gen_altpll.v Line: 51
+    Info (15099): Implementing clock multiplication of 9, clock division of 50, and phase shift of 0 degrees (0 ps) for clk_gen:pll|altpll:altpll_component|clk_gen_altpll:auto_generated|wire_pll1_clk[0] port File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/clk_gen_altpll.v Line: 51
+Info (171003): Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
+Warning (292013): Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature.
+Info (176444): Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
+    Info (176445): Device EP4CE6F17C8 is compatible
+    Info (176445): Device EP4CE15F17C8 is compatible
+    Info (176445): Device EP4CE22F17C8 is compatible
+Info (169124): Fitter converted 1 user pins into dedicated programming pins
+    Info (169125): Pin ~ALTERA_nCEO~ is reserved at location F16
+Critical Warning (169123): Ignored reserve pin assignment to SPI programming pin Data[1]/ASDO File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/clock_restore.sv Line: 26
+Critical Warning (169123): Ignored reserve pin assignment to SPI programming pin FLASH_nCE/nCSO File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/clock_restore.sv Line: 26
+Critical Warning (169123): Ignored reserve pin assignment to SPI programming pin DCLK File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/clock_restore.sv Line: 26
+Critical Warning (169123): Ignored reserve pin assignment to SPI programming pin Data[0] File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/clock_restore.sv Line: 26
+Warning (169143): Ignored configuration mode setting -- set configuration mode to remote update mode operating in Active Serial programming mode File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/rmtupdt_pip.tdf Line: 69
+Warning (15714): Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details
+Info (176045): Design uses memory blocks. Violating setup or hold times of memory block address registers for either read or write operations could cause memory contents to be corrupted. Make sure that all memory block address registers meet the setup and hold time requirements.
+Info (332164): Evaluating HDL-embedded SDC commands
+    Info (332165): Entity sld_hub
+        Info (332166): create_clock -name altera_reserved_tck [get_ports {altera_reserved_tck}] -period 10MHz   
+        Info (332166): set_clock_groups -asynchronous -group {altera_reserved_tck}
+Info (332104): Reading SDC File: 'phone.sdc'
+Info (332110): Deriving PLL clocks
+    Info (332110): create_generated_clock -source {pll|altpll_component|auto_generated|pll1|inclk[0]} -divide_by 50 -multiply_by 9 -duty_cycle 50.00 -name {pll|altpll_component|auto_generated|pll1|clk[0]} {pll|altpll_component|auto_generated|pll1|clk[0]}
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332154): The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.
+Info (332129): Detected timing requirements -- optimizing circuit to achieve only the specified requirements
+Info (332111): Found 3 clocks
+    Info (332111):   Period   Clock Name
+    Info (332111): ======== ============
+    Info (332111):  100.000 altera_reserved_tck
+    Info (332111):  111.111 pll|altpll_component|auto_generated|pll1|clk[0]
+    Info (332111):   20.000      sys_clk
+Info (176353): Automatically promoted node clk_gen:pll|altpll:altpll_component|clk_gen_altpll:auto_generated|wire_pll1_clk[0] (placed in counter C0 of PLL_1) File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/clk_gen_altpll.v Line: 93
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G3
+Info (176353): Automatically promoted node sys_clk~input (placed in PIN E1 (CLK1, DIFFCLK_0n)) File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 2
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G2
+Info (176353): Automatically promoted node altera_internal_jtag~TCKUTAP 
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
+Info (176353): Automatically promoted node sys_rst_n~input (placed in PIN M15 (CLK6, DIFFCLK_3p)) File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 2
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G9
+    Info (176356): Following destination nodes may be non-global or may not use global or regional clocks
+        Info (176357): Destination node ready~0 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 12
+        Info (176357): Destination node player:movie|reset_ok~0 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/player.sv Line: 15
+        Info (176357): Destination node player:movie|clock_restore:restore|allow File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/clock_restore.sv Line: 10
+Info (176353): Automatically promoted node player:movie|sr[1]  File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/player.sv Line: 18
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
+Info (176353): Automatically promoted node sync_reset[1]  File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 16
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
+    Info (176356): Following destination nodes may be non-global or may not use global or regional clocks
+        Info (176357): Destination node tft_bl~0 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 9
+        Info (176357): Destination node comb~0
+Info (176353): Automatically promoted node player:movie|clock_restore:restore|allow  File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/clock_restore.sv Line: 10
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
+Info (176353): Automatically promoted node ready~0  File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 12
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
+Info (176233): Starting register packing
+Info (176235): Finished register packing
+    Extra Info (176218): Packed 16 registers into blocks of type Embedded multiplier block
+    Extra Info (176220): Created 16 register duplicates
+Warning (15064): PLL "clk_gen:pll|altpll:altpll_component|clk_gen_altpll:auto_generated|pll1" output port clk[0] feeds output pin "tft_clk~output" via non-dedicated routing -- jitter performance depends on switching rate of other design elements. Use PLL dedicated clock outputs to ensure jitter performance File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/db/clk_gen_altpll.v Line: 51
+Info (171121): Fitter preparation operations ending: elapsed time is 00:00:02
+Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
+Info (170189): Fitter placement preparation operations beginning
+Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:01
+Info (170191): Fitter placement operations beginning
+Info (170137): Fitter placement was successful
+Info (170192): Fitter placement operations ending: elapsed time is 00:00:03
+Info (170193): Fitter routing operations beginning
+Info (170195): Router estimated average interconnect usage is 22% of the available device resources
+    Info (170196): Router estimated peak interconnect usage is 28% of the available device resources in the region that extends from location X11_Y0 to location X22_Y11
+Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
+    Info (170201): Optimizations that may affect the design's routability were skipped
+    Info (170200): Optimizations that may affect the design's timing were skipped
+Info (170194): Fitter routing operations ending: elapsed time is 00:00:02
+Info (11888): Total time spent on timing analysis during the Fitter is 1.56 seconds.
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:01
+Warning (171167): Found invalid Fitter assignments. See the Ignored Assignments panel in the Fitter Compilation Report for more information.
+Warning (169180): Following 1 pins must use external clamping diodes.
+    Info (169178): Pin player:movie|clock_restore:restore|asmi~ALTERA_DATA0 uses I/O standard 3.3-V LVTTL at H2 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/clock_restore.sv Line: 26
+Warning (169177): 10 pins must meet Intel FPGA requirements for 3.3-, 3.0-, and 2.5-V interfaces. For more information, refer to AN 447: Interfacing Cyclone IV E Devices with 3.3/3.0/2.5-V LVTTL/LVCMOS I/O Systems.
+    Info (169178): Pin ctp_sda uses I/O standard 3.3-V LVTTL at N2 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 6
+    Info (169178): Pin ctp_int uses I/O standard 3.3-V LVTTL at P1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 6
+    Info (169178): Pin rtc_sda uses I/O standard 3.3-V LVTTL at N14 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 6
+    Info (169178): Pin sys_clk uses I/O standard 3.3-V LVTTL at E1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 2
+    Info (169178): Pin sys_rst_n uses I/O standard 3.3-V LVTTL at M15 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 2
+    Info (169178): Pin sd_miso uses I/O standard 3.3-V LVTTL at J16 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 4
+    Info (169178): Pin key_n[0] uses I/O standard 3.3-V LVTTL at M2 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 3
+    Info (169178): Pin key_n[1] uses I/O standard 3.3-V LVTTL at M1 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 3
+    Info (169178): Pin key_n[2] uses I/O standard 3.3-V LVTTL at E15 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 3
+    Info (169178): Pin key_n[3] uses I/O standard 3.3-V LVTTL at E16 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/phone.sv Line: 3
+Warning (169203): PCI-clamp diode is not supported in this mode. The following 1 pins must meet the Intel FPGA requirements for 3.3V, 3.0V, and 2.5V interfaces if they are connected to devices other than the supported configuration devices. In these cases, Intel recommends termination method as specified in the Application Note 447.
+    Info (169178): Pin player:movie|clock_restore:restore|asmi~ALTERA_DATA0 uses I/O standard 3.3-V LVTTL at H2 File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/rtl/clock_restore.sv Line: 26
+Info (144001): Generated suppressed messages file C:/Users/12076/Desktop/test/43_tft_phone_480x272/quartus_prj/output_files/phone.fit.smsg
+Info: Quartus Prime Fitter was successful. 0 errors, 12 warnings
+    Info: Peak virtual memory: 5656 megabytes
+    Info: Processing ended: Thu Dec 17 20:59:14 2026
+    Info: Elapsed time: 00:00:13
+    Info: Total CPU time (on all processors): 00:00:19
+Info: *******************************************************************
+Info: Running Quartus Prime Assembler
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Thu Dec 17 20:59:15 2026
+Info: Command: quartus_asm --read_settings_files=off --write_settings_files=off phone -c phone
+Info (115031): Writing out detailed assembly data for power analysis
+Info (115030): Assembler is generating device programming files
+Info: Quartus Prime Assembler was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4768 megabytes
+    Info: Processing ended: Thu Dec 17 20:59:16 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+Info (293026): Skipped module Power Analyzer due to the assignment FLOW_ENABLE_POWER_ANALYZER
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Thu Dec 17 20:59:17 2026
+Info: Command: quartus_sta phone -c phone
+Info: qsta_default_script.tcl version: #1
+Info (20032): Parallel compilation is enabled and will use up to 4 processors
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (332164): Evaluating HDL-embedded SDC commands
+    Info (332165): Entity sld_hub
+        Info (332166): create_clock -name altera_reserved_tck [get_ports {altera_reserved_tck}] -period 10MHz   
+        Info (332166): set_clock_groups -asynchronous -group {altera_reserved_tck}
+Info (332104): Reading SDC File: 'phone.sdc'
+Info (332110): Deriving PLL clocks
+    Info (332110): create_generated_clock -source {pll|altpll_component|auto_generated|pll1|inclk[0]} -divide_by 50 -multiply_by 9 -duty_cycle 50.00 -name {pll|altpll_component|auto_generated|pll1|clk[0]} {pll|altpll_component|auto_generated|pll1|clk[0]}
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1200mV 85C Model
+Info (332146): Worst-case setup slack is 3.488
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     3.488               0.000 sys_clk 
+    Info (332119):    45.224               0.000 altera_reserved_tck 
+    Info (332119):    48.002               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case hold slack is 0.451
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.451               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+    Info (332119):     0.452               0.000 altera_reserved_tck 
+    Info (332119):     0.452               0.000 sys_clk 
+Info (332146): Worst-case recovery slack is 15.388
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    15.388               0.000 sys_clk 
+    Info (332119):    96.349               0.000 altera_reserved_tck 
+    Info (332119):   103.261               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case removal slack is 1.148
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     1.148               0.000 sys_clk 
+    Info (332119):     1.348               0.000 altera_reserved_tck 
+    Info (332119):     1.745               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case minimum pulse width slack is 9.405
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.405               0.000 sys_clk 
+    Info (332119):    45.235               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+    Info (332119):    49.451               0.000 altera_reserved_tck 
+Info (332114): Report Metastability: Found 19 synchronizer chains.
+    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+    Info (332114): Number of Synchronizer Chains Found: 19
+    Info (332114): Shortest Synchronizer Chain: 2 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+    Info (332114): Worst Case Available Settling Time: 19.039 ns
+Info: Analyzing Slow 1200mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 4.894
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     4.894               0.000 sys_clk 
+    Info (332119):    45.588               0.000 altera_reserved_tck 
+    Info (332119):    48.286               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case hold slack is 0.400
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.400               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+    Info (332119):     0.400               0.000 sys_clk 
+    Info (332119):     0.401               0.000 altera_reserved_tck 
+Info (332146): Worst-case recovery slack is 15.730
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    15.730               0.000 sys_clk 
+    Info (332119):    96.561               0.000 altera_reserved_tck 
+    Info (332119):   103.819               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case removal slack is 1.053
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     1.053               0.000 sys_clk 
+    Info (332119):     1.238               0.000 altera_reserved_tck 
+    Info (332119):     1.555               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case minimum pulse width slack is 9.424
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.424               0.000 sys_clk 
+    Info (332119):    45.435               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+    Info (332119):    49.323               0.000 altera_reserved_tck 
+Info (332114): Report Metastability: Found 19 synchronizer chains.
+    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+    Info (332114): Number of Synchronizer Chains Found: 19
+    Info (332114): Shortest Synchronizer Chain: 2 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+    Info (332114): Worst Case Available Settling Time: 19.134 ns
+Info: Analyzing Fast 1200mV 0C Model
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 12.770
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    12.770               0.000 sys_clk 
+    Info (332119):    48.110               0.000 altera_reserved_tck 
+    Info (332119):    52.380               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case hold slack is 0.185
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.185               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+    Info (332119):     0.186               0.000 altera_reserved_tck 
+    Info (332119):     0.186               0.000 sys_clk 
+Info (332146): Worst-case recovery slack is 17.850
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    17.850               0.000 sys_clk 
+    Info (332119):    98.222               0.000 altera_reserved_tck 
+    Info (332119):   107.605               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case removal slack is 0.489
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.489               0.000 sys_clk 
+    Info (332119):     0.562               0.000 altera_reserved_tck 
+    Info (332119):     0.718               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case minimum pulse width slack is 9.198
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.198               0.000 sys_clk 
+    Info (332119):    45.435               0.000 pll|altpll_component|auto_generated|pll1|clk[0] 
+    Info (332119):    49.292               0.000 altera_reserved_tck 
+Info (332114): Report Metastability: Found 19 synchronizer chains.
+    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+    Info (332114): Number of Synchronizer Chains Found: 19
+    Info (332114): Shortest Synchronizer Chain: 2 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+    Info (332114): Worst Case Available Settling Time: 19.577 ns
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4939 megabytes
+    Info: Processing ended: Thu Dec 17 20:59:20 2026
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:03
+Info (293000): Quartus Prime Full Compilation was successful. 0 errors, 54 warnings
+Info (23030): Evaluation of Tcl script d:/quartus/quartus/common/tcl/internal/qsh_flow.tcl was successful
+Info: Quartus Prime Shell was successful. 0 errors, 54 warnings
+    Info: Peak virtual memory: 4796 megabytes
+    Info: Processing ended: Thu Dec 17 20:59:20 2026
+    Info: Elapsed time: 00:00:55
+    Info: Total CPU time (on all processors): 00:01:10

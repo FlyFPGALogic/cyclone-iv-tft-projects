@@ -1,0 +1,19 @@
+# PASS missing VIDEO.BIN, rendered text, pressing KEY3
+# PASS address mode byte=1
+# PASS SPI, FAT32, 7 full scans, rotation, pause, frame cadence and EOF loop
+# PASS power/reset, held wake, touch at 29999, continuous video, 30000 ms paused, frame boundary, KEY4
+# PASS standby frame      130560 active pixels
+# PASS home frame      130560 active pixels
+# PASS standby, ignore multitouch, held wake, release without launch
+# PASS touched both launcher icons
+# PASS tools frame      130560 active pixels
+# PASS settings frame      130560 active pixels
+# PASS watch frame      130560 active pixels
+# PASS restored frame      130560 active pixels
+# PASS reset frame      130560 active pixels
+# PASS video timeout, restored clock, second wake and physical RESET input
+# PASS cold retry, video and RESET interruption, all 22528 reversed-order bytes
+# PASS missing VIDEO.BIN, rendered text, pressing KEY3
+# PASS address mode byte=0
+# PASS SPI, FAT32, 7 full scans, rotation, pause, frame cadence and EOF loop
+# PASS RTC I2C, midnight, resync, edit, save, cancel, repeat, both swipes, multitouch, watch, video

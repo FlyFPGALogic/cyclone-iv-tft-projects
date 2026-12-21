@@ -1,0 +1,15 @@
+# Quartus and simulator caches
+db/
+incremental_db/
+greybox_tmp/
+work/
+__pycache__/
+*.pyc
+*.wlf
+*.qws
+*.jditmp
+*.done
+*.bak
+.env*
+transcript
+Thumbs.db

@@ -1,0 +1,16 @@
+Fitter Status : Successful - Wed Dec 16 20:34:26 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : tft_char
+Top-level Entity Name : tft_char
+Family : Cyclone IV E
+Device : EP4CE10F17C8
+Timing Models : Final
+Total logic elements : 5,748 / 10,320 ( 56 % )
+    Total combinational functions : 5,333 / 10,320 ( 52 % )
+    Dedicated logic registers : 1,394 / 10,320 ( 14 % )
+Total registers : 1394
+Total pins : 33 / 180 ( 18 % )
+Total virtual pins : 0
+Total memory bits : 352,032 / 423,936 ( 83 % )
+Embedded Multiplier 9-bit elements : 2 / 46 ( 4 % )
+Total PLLs : 1 / 2 ( 50 % )

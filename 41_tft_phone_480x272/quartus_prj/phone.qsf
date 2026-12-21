@@ -1,0 +1,137 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE10F17C8
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 4
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to rgb_tft[*]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to ctp_*
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to tft_*
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to hsync
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to vsync
+set_location_assignment PIN_E1 -to sys_clk
+set_location_assignment PIN_M15 -to sys_rst_n
+set_location_assignment PIN_M2 -to key_n[0]
+set_location_assignment PIN_M1 -to key_n[1]
+set_location_assignment PIN_N1 -to ctp_scl
+set_location_assignment PIN_N2 -to ctp_sda
+set_location_assignment PIN_P2 -to ctp_rst_n
+set_location_assignment PIN_P1 -to ctp_int
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to ctp_*
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to ctp_sda
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to ctp_scl
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to key_n[*]
+set_location_assignment PIN_L3 -to tft_bl
+set_location_assignment PIN_L2 -to tft_clk
+set_location_assignment PIN_K1 -to tft_de
+set_location_assignment PIN_K2 -to vsync
+set_location_assignment PIN_L1 -to hsync
+set_location_assignment PIN_G1 -to rgb_tft[15]
+set_location_assignment PIN_F5 -to rgb_tft[14]
+set_location_assignment PIN_F3 -to rgb_tft[13]
+set_location_assignment PIN_F2 -to rgb_tft[12]
+set_location_assignment PIN_F1 -to rgb_tft[11]
+set_location_assignment PIN_E5 -to rgb_tft[10]
+set_location_assignment PIN_D4 -to rgb_tft[9]
+set_location_assignment PIN_J6 -to rgb_tft[8]
+set_location_assignment PIN_K6 -to rgb_tft[7]
+set_location_assignment PIN_L6 -to rgb_tft[6]
+set_location_assignment PIN_J2 -to rgb_tft[5]
+set_location_assignment PIN_J1 -to rgb_tft[4]
+set_location_assignment PIN_L4 -to rgb_tft[3]
+set_location_assignment PIN_K5 -to rgb_tft[2]
+set_location_assignment PIN_G5 -to rgb_tft[1]
+set_location_assignment PIN_G2 -to rgb_tft[0]
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
+set_global_assignment -name QIP_FILE ip_core/clk_gen/clk_gen.qip
+set_global_assignment -name TOP_LEVEL_ENTITY phone
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_global_assignment -name SDC_FILE phone.sdc
+
+set_global_assignment -name LAST_QUARTUS_VERSION "25.1std.0 Lite Edition"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
+set_location_assignment PIN_E15 -to key_n[2]
+set_location_assignment PIN_E16 -to key_n[3]
+set_location_assignment PIN_P15 -to rtc_scl
+set_location_assignment PIN_N14 -to rtc_sda
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to rtc_scl
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to rtc_sda
+set_location_assignment PIN_J12 -to sd_clk
+set_location_assignment PIN_J14 -to sd_mosi
+set_location_assignment PIN_J16 -to sd_miso
+set_location_assignment PIN_K12 -to sd_cs_n
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to sd_miso
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to sd_cs_n
+set_global_assignment -name OPTIMIZATION_MODE "AGGRESSIVE AREA"
+set_global_assignment -name VERILOG_FILE ../rtl/pcf8563_bus.v
+set_global_assignment -name VERILOG_FILE ../rtl/tft_ctrl.v
+set_global_assignment -name VERILOG_FILE ../rtl/touch_bus.v
+set_global_assignment -name VERILOG_FILE ../rtl/touch_panel.v
+set_global_assignment -name VERILOG_FILE ../rtl/wall_clock.v
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/desktop.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/display.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/fat_video.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/game.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/navigation.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/idle_control.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/clock_restore.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/phone.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/player.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/scene.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/sd_spi.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/status_text.sv
+set_global_assignment -name MISC_FILE alps_pal.mem
+set_global_assignment -name MISC_FILE alps.mem
+set_global_assignment -name MISC_FILE city.mem
+set_global_assignment -name MISC_FILE glyphs.mem
+set_global_assignment -name MISC_FILE icons.mem
+set_global_assignment -name MISC_FILE palette.mem
+set_global_assignment -name MISC_FILE sprite.mem
+set_global_assignment -name MISC_FILE type.mem
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/scan_probe.sv
+
+set_global_assignment -name VERILOG_FILE ../rtl/standby_clock.v
+set_global_assignment -name MISC_FILE boot00.mem
+set_global_assignment -name MISC_FILE boot01.mem
+set_global_assignment -name MISC_FILE boot02.mem
+set_global_assignment -name MISC_FILE boot03.mem
+set_global_assignment -name MISC_FILE boot04.mem
+set_global_assignment -name MISC_FILE boot05.mem
+set_global_assignment -name MISC_FILE boot06.mem
+set_global_assignment -name MISC_FILE boot07.mem
+set_global_assignment -name MISC_FILE boot08.mem
+set_global_assignment -name MISC_FILE boot09.mem
+set_global_assignment -name MISC_FILE boot10.mem
+set_global_assignment -name MISC_FILE boot11.mem
+set_global_assignment -name MISC_FILE boot12.mem
+set_global_assignment -name MISC_FILE boot13.mem
+set_global_assignment -name MISC_FILE boot14.mem
+set_global_assignment -name MISC_FILE boot15.mem
+set_global_assignment -name MISC_FILE boot16.mem
+set_global_assignment -name MISC_FILE boot17.mem
+set_global_assignment -name MISC_FILE boot18.mem
+set_global_assignment -name MISC_FILE boot19.mem
+set_global_assignment -name MISC_FILE boot20.mem
+set_global_assignment -name MISC_FILE boot21.mem
+set_instance_assignment -name AUTO_ROM_RECOGNITION OFF -to face
+set_global_assignment -name MIF_FILE boot00.mif
+set_global_assignment -name MIF_FILE boot01.mif
+set_global_assignment -name MIF_FILE boot02.mif
+set_global_assignment -name MIF_FILE boot03.mif
+set_global_assignment -name MIF_FILE boot04.mif
+set_global_assignment -name MIF_FILE boot05.mif
+set_global_assignment -name MIF_FILE boot06.mif
+set_global_assignment -name MIF_FILE boot07.mif
+set_global_assignment -name MIF_FILE boot08.mif
+set_global_assignment -name MIF_FILE boot09.mif
+set_global_assignment -name MIF_FILE boot10.mif
+set_global_assignment -name MIF_FILE boot11.mif
+set_global_assignment -name MIF_FILE boot12.mif
+set_global_assignment -name MIF_FILE boot13.mif
+set_global_assignment -name MIF_FILE boot14.mif
+set_global_assignment -name MIF_FILE boot15.mif
+set_global_assignment -name MIF_FILE boot16.mif
+set_global_assignment -name MIF_FILE boot17.mif
+set_global_assignment -name MIF_FILE boot18.mif
+set_global_assignment -name MIF_FILE boot19.mif
+set_global_assignment -name MIF_FILE boot20.mif
+set_global_assignment -name MIF_FILE boot21.mif
+

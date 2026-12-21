@@ -1,0 +1,602 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Info: *******************************************************************
+Info: Running Quartus Prime Shell
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Wed Dec 16 17:15:02 2026
+Info: Command: quartus_sh --flow compile tft_char
+Info: Quartus(args): compile tft_char
+Info: Project Name = C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/tft_char
+Info: Revision Name = tft_char
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Wed Dec 16 17:15:02 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off tft_char -c tft_char
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/34_tft_char_480x272/rtl/touch_bus.v
+    Info (12023): Found entity 1: touch_bus File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/touch_bus.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/34_tft_char_480x272/rtl/touch_panel.v
+    Info (12023): Found entity 1: touch_panel File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/touch_panel.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/34_tft_char_480x272/rtl/touch_keys.v
+    Info (12023): Found entity 1: touch_keys File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/touch_keys.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/34_tft_char_480x272/rtl/pcf8563_bus.v
+    Info (12023): Found entity 1: pcf8563_bus File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/pcf8563_bus.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/34_tft_char_480x272/rtl/clock_link.v
+    Info (12023): Found entity 1: clock_link File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/clock_link.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/34_tft_char_480x272/rtl/clock_font.v
+    Info (12023): Found entity 1: clock_font File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/clock_font.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/34_tft_char_480x272/rtl/landscape.v
+    Info (12023): Found entity 1: landscape File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/landscape.v Line: 2
+Info (12021): Found 2 design units, including 2 entities, in source file /users/12076/desktop/test/34_tft_char_480x272/rtl/wall_clock.v
+    Info (12023): Found entity 1: wall_clock File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/wall_clock.v Line: 2
+    Info (12023): Found entity 2: clock_key File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/wall_clock.v Line: 301
+Info (12021): Found 1 design units, including 1 entities, in source file ip_core/clk_gen/clk_gen.v
+    Info (12023): Found entity 1: clk_gen File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/ip_core/clk_gen/clk_gen.v Line: 39
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/34_tft_char_480x272/rtl/tft_pic.v
+    Info (12023): Found entity 1: tft_pic File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_pic.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/34_tft_char_480x272/rtl/tft_ctrl.v
+    Info (12023): Found entity 1: tft_ctrl File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_ctrl.v Line: 20
+Info (12021): Found 1 design units, including 1 entities, in source file /users/12076/desktop/test/34_tft_char_480x272/rtl/tft_char.v
+    Info (12023): Found entity 1: tft_char File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 20
+Info (12127): Elaborating entity "tft_char" for the top level hierarchy
+Info (12128): Elaborating entity "clk_gen" for hierarchy "clk_gen:clk_gen_inst" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 75
+Info (12128): Elaborating entity "altpll" for hierarchy "clk_gen:clk_gen_inst|altpll:altpll_component" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/ip_core/clk_gen/clk_gen.v Line: 103
+Info (12130): Elaborated megafunction instantiation "clk_gen:clk_gen_inst|altpll:altpll_component" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/ip_core/clk_gen/clk_gen.v Line: 103
+Info (12133): Instantiated megafunction "clk_gen:clk_gen_inst|altpll:altpll_component" with the following parameter: File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/ip_core/clk_gen/clk_gen.v Line: 103
+    Info (12134): Parameter "bandwidth_type" = "AUTO"
+    Info (12134): Parameter "clk0_divide_by" = "50"
+    Info (12134): Parameter "clk0_duty_cycle" = "50"
+    Info (12134): Parameter "clk0_multiply_by" = "9"
+    Info (12134): Parameter "clk0_phase_shift" = "0"
+    Info (12134): Parameter "compensate_clock" = "CLK0"
+    Info (12134): Parameter "inclk0_input_frequency" = "20000"
+    Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+    Info (12134): Parameter "lpm_hint" = "CBX_MODULE_PREFIX=clk_gen"
+    Info (12134): Parameter "lpm_type" = "altpll"
+    Info (12134): Parameter "operation_mode" = "NORMAL"
+    Info (12134): Parameter "pll_type" = "AUTO"
+    Info (12134): Parameter "port_activeclock" = "PORT_UNUSED"
+    Info (12134): Parameter "port_areset" = "PORT_USED"
+    Info (12134): Parameter "port_clkbad0" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkbad1" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkloss" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkswitch" = "PORT_UNUSED"
+    Info (12134): Parameter "port_configupdate" = "PORT_UNUSED"
+    Info (12134): Parameter "port_fbin" = "PORT_UNUSED"
+    Info (12134): Parameter "port_inclk0" = "PORT_USED"
+    Info (12134): Parameter "port_inclk1" = "PORT_UNUSED"
+    Info (12134): Parameter "port_locked" = "PORT_USED"
+    Info (12134): Parameter "port_pfdena" = "PORT_UNUSED"
+    Info (12134): Parameter "port_phasecounterselect" = "PORT_UNUSED"
+    Info (12134): Parameter "port_phasedone" = "PORT_UNUSED"
+    Info (12134): Parameter "port_phasestep" = "PORT_UNUSED"
+    Info (12134): Parameter "port_phaseupdown" = "PORT_UNUSED"
+    Info (12134): Parameter "port_pllena" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scanaclr" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scanclk" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scanclkena" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scandata" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scandataout" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scandone" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scanread" = "PORT_UNUSED"
+    Info (12134): Parameter "port_scanwrite" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clk0" = "PORT_USED"
+    Info (12134): Parameter "port_clk1" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clk2" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clk3" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clk4" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clk5" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena0" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena1" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena2" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena3" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena4" = "PORT_UNUSED"
+    Info (12134): Parameter "port_clkena5" = "PORT_UNUSED"
+    Info (12134): Parameter "port_extclk0" = "PORT_UNUSED"
+    Info (12134): Parameter "port_extclk1" = "PORT_UNUSED"
+    Info (12134): Parameter "port_extclk2" = "PORT_UNUSED"
+    Info (12134): Parameter "port_extclk3" = "PORT_UNUSED"
+    Info (12134): Parameter "self_reset_on_loss_lock" = "OFF"
+    Info (12134): Parameter "width_clock" = "5"
+Info (12021): Found 1 design units, including 1 entities, in source file db/clk_gen_altpll.v
+    Info (12023): Found entity 1: clk_gen_altpll File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/clk_gen_altpll.v Line: 31
+Info (12128): Elaborating entity "clk_gen_altpll" for hierarchy "clk_gen:clk_gen_inst|altpll:altpll_component|clk_gen_altpll:auto_generated" File: d:/quartus/quartus/libraries/megafunctions/altpll.tdf Line: 898
+Info (12128): Elaborating entity "tft_ctrl" for hierarchy "tft_ctrl:tft_ctrl_inst" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 93
+Info (12128): Elaborating entity "wall_clock" for hierarchy "wall_clock:clock_inst" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 109
+Info (12128): Elaborating entity "clock_key" for hierarchy "wall_clock:clock_inst|clock_key:buttons[0].button" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/wall_clock.v Line: 43
+Info (12128): Elaborating entity "clock_key" for hierarchy "wall_clock:clock_inst|clock_key:buttons[2].button" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/wall_clock.v Line: 43
+Info (12128): Elaborating entity "touch_keys" for hierarchy "wall_clock:clock_inst|touch_keys:touch" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/wall_clock.v Line: 162
+Warning (10230): Verilog HDL assignment warning at touch_keys.v(24): truncated value with size 32 to match size of target (4) File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/touch_keys.v Line: 24
+Warning (10230): Verilog HDL assignment warning at touch_keys.v(25): truncated value with size 32 to match size of target (4) File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/touch_keys.v Line: 25
+Warning (10230): Verilog HDL assignment warning at touch_keys.v(26): truncated value with size 32 to match size of target (4) File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/touch_keys.v Line: 26
+Info (12128): Elaborating entity "pcf8563_bus" for hierarchy "wall_clock:clock_inst|pcf8563_bus:bus" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/wall_clock.v Line: 204
+Info (10264): Verilog HDL Case Statement information at pcf8563_bus.v(80): all case item expressions in this case statement are onehot File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/pcf8563_bus.v Line: 80
+Info (12128): Elaborating entity "touch_panel" for hierarchy "touch_panel:panel" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 113
+Info (12128): Elaborating entity "touch_bus" for hierarchy "touch_panel:panel|touch_bus:bus" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/touch_panel.v Line: 31
+Info (10264): Verilog HDL Case Statement information at touch_bus.v(72): all case item expressions in this case statement are onehot File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/touch_bus.v Line: 72
+Info (12128): Elaborating entity "clock_link" for hierarchy "clock_link:link_inst" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 120
+Info (12128): Elaborating entity "sld_virtual_jtag" for hierarchy "clock_link:link_inst|sld_virtual_jtag:probe" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/clock_link.v Line: 23
+Info (12130): Elaborated megafunction instantiation "clock_link:link_inst|sld_virtual_jtag:probe" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/clock_link.v Line: 23
+Info (12133): Instantiated megafunction "clock_link:link_inst|sld_virtual_jtag:probe" with the following parameter: File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/clock_link.v Line: 23
+    Info (12134): Parameter "sld_auto_instance_index" = "NO"
+    Info (12134): Parameter "sld_instance_index" = "0"
+    Info (12134): Parameter "sld_ir_width" = "2"
+Info (12128): Elaborating entity "sld_virtual_jtag_basic" for hierarchy "clock_link:link_inst|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag.v Line: 152
+Info (12131): Elaborated megafunction instantiation "clock_link:link_inst|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst", which is child of megafunction instantiation "clock_link:link_inst|sld_virtual_jtag:probe" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag.v Line: 152
+Info (12128): Elaborating entity "sld_virtual_jtag_impl" for hierarchy "clock_link:link_inst|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag_basic.v Line: 152
+Info (12131): Elaborated megafunction instantiation "clock_link:link_inst|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst", which is child of megafunction instantiation "clock_link:link_inst|sld_virtual_jtag:probe" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag_basic.v Line: 152
+Info (12128): Elaborating entity "sld_jtag_endpoint_adapter" for hierarchy "clock_link:link_inst|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst|sld_jtag_endpoint_adapter:jtag_signal_adapter" File: d:/quartus/quartus/libraries/megafunctions/sld_virtual_jtag_basic.v Line: 415
+Info (12128): Elaborating entity "sld_jtag_endpoint_adapter_impl" for hierarchy "clock_link:link_inst|sld_virtual_jtag:probe|sld_virtual_jtag_basic:sld_virtual_jtag_basic_inst|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst|sld_jtag_endpoint_adapter:jtag_signal_adapter|sld_jtag_endpoint_adapter_impl:sld_jtag_endpoint_adapter_impl_inst" File: d:/quartus/quartus/libraries/megafunctions/sld_jtag_endpoint_adapter.vhd Line: 232
+Info (12128): Elaborating entity "tft_pic" for hierarchy "tft_pic:tft_pic_inst" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 141
+Info (12128): Elaborating entity "landscape" for hierarchy "tft_pic:tft_pic_inst|landscape:picture" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_pic.v Line: 56
+Warning (10030): Net "lo.data_a" at landscape.v(3) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/landscape.v Line: 3
+Warning (10030): Net "lo.waddr_a" at landscape.v(3) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/landscape.v Line: 3
+Warning (10030): Net "hi.data_a" at landscape.v(4) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/landscape.v Line: 4
+Warning (10030): Net "hi.waddr_a" at landscape.v(4) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/landscape.v Line: 4
+Warning (10030): Net "lo.we_a" at landscape.v(3) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/landscape.v Line: 3
+Warning (10030): Net "hi.we_a" at landscape.v(4) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/landscape.v Line: 4
+Info (12128): Elaborating entity "clock_font" for hierarchy "tft_pic:tft_pic_inst|clock_font:font" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_pic.v Line: 189
+Warning (10030): Net "atlas.data_a" at clock_font.v(7) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/clock_font.v Line: 7
+Warning (10030): Net "atlas.waddr_a" at clock_font.v(7) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/clock_font.v Line: 7
+Warning (10030): Net "atlas.we_a" at clock_font.v(7) has no driver or initial value, using a default initial value '0' File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/clock_font.v Line: 7
+Info (11170): Starting IP generation for the debug fabric: alt_sld_fab.
+Info (11172): 2026.12.16.17:15:14 Progress: Loading sld68f13929/alt_sld_fab_wrapper_hw.tcl
+Info (11172): Alt_sld_fab.alt_sld_fab: SLD fabric agents which did not specify prefer_host were connected to JTAG
+Info (11172): Alt_sld_fab: Generating "alt_sld_fab" for QUARTUS_SYNTH
+Info (11172): Alt_sld_fab: "alt_sld_fab" instantiated alt_sld_fab "alt_sld_fab"
+Info (11172): Presplit: "alt_sld_fab" instantiated altera_super_splitter "presplit"
+Info (11172): Splitter: "alt_sld_fab" instantiated altera_sld_splitter "splitter"
+Info (11172): Sldfabric: "alt_sld_fab" instantiated altera_sld_jtag_hub "sldfabric"
+Info (11172): Ident: "alt_sld_fab" instantiated altera_connection_identification_hub "ident"
+Info (11172): Alt_sld_fab: Done "alt_sld_fab" with 6 modules, 6 files
+Info (11171): Finished IP generation for the debug fabric: alt_sld_fab.
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sld68f13929/alt_sld_fab.v
+    Info (12023): Found entity 1: alt_sld_fab File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/ip/sld68f13929/alt_sld_fab.v Line: 9
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sld68f13929/submodules/alt_sld_fab_alt_sld_fab.v
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/ip/sld68f13929/submodules/alt_sld_fab_alt_sld_fab.v Line: 9
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sld68f13929/submodules/alt_sld_fab_alt_sld_fab_ident.sv
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_ident File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/ip/sld68f13929/submodules/alt_sld_fab_alt_sld_fab_ident.sv Line: 33
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sld68f13929/submodules/alt_sld_fab_alt_sld_fab_presplit.sv
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_presplit File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/ip/sld68f13929/submodules/alt_sld_fab_alt_sld_fab_presplit.sv Line: 3
+Info (12021): Found 2 design units, including 1 entities, in source file db/ip/sld68f13929/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd
+    Info (12022): Found design unit 1: alt_sld_fab_alt_sld_fab_sldfabric-rtl File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/ip/sld68f13929/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd Line: 102
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_sldfabric File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/ip/sld68f13929/submodules/alt_sld_fab_alt_sld_fab_sldfabric.vhd Line: 11
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/sld68f13929/submodules/alt_sld_fab_alt_sld_fab_splitter.sv
+    Info (12023): Found entity 1: alt_sld_fab_alt_sld_fab_splitter File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/ip/sld68f13929/submodules/alt_sld_fab_alt_sld_fab_splitter.sv Line: 3
+Info (19000): Inferred 3 megafunctions from design logic
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "tft_pic:tft_pic_inst|clock_font:font|atlas_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to ROM
+        Info (286033): Parameter WIDTH_A set to 2
+        Info (286033): Parameter WIDTHAD_A set to 16
+        Info (286033): Parameter NUMWORDS_A set to 50160
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter INIT_FILE set to db/tft_char.ram0_clock_font_89fa08b4.hdl.mif
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "tft_pic:tft_pic_inst|landscape:picture|lo_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to ROM
+        Info (286033): Parameter WIDTH_A set to 4
+        Info (286033): Parameter WIDTHAD_A set to 16
+        Info (286033): Parameter NUMWORDS_A set to 40800
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter INIT_FILE set to db/tft_char.ram0_landscape_a85fedca.hdl.mif
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "tft_pic:tft_pic_inst|landscape:picture|hi_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to ROM
+        Info (286033): Parameter WIDTH_A set to 2
+        Info (286033): Parameter WIDTHAD_A set to 16
+        Info (286033): Parameter NUMWORDS_A set to 40800
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter INIT_FILE set to db/tft_char.ram1_landscape_a85fedca.hdl.mif
+Info (278001): Inferred 4 megafunctions from design logic
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "tft_pic:tft_pic_inst|Mod0" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_pic.v Line: 192
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "wall_clock:clock_inst|Mod0" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/wall_clock.v Line: 138
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "tft_pic:tft_pic_inst|clock_font:font|Mult0" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/clock_font.v Line: 15
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "wall_clock:clock_inst|Mod1" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/wall_clock.v Line: 138
+Info (12130): Elaborated megafunction instantiation "tft_pic:tft_pic_inst|clock_font:font|altsyncram:atlas_rtl_0"
+Info (12133): Instantiated megafunction "tft_pic:tft_pic_inst|clock_font:font|altsyncram:atlas_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "ROM"
+    Info (12134): Parameter "WIDTH_A" = "2"
+    Info (12134): Parameter "WIDTHAD_A" = "16"
+    Info (12134): Parameter "NUMWORDS_A" = "50160"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "INIT_FILE" = "db/tft_char.ram0_clock_font_89fa08b4.hdl.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_hf71.tdf
+    Info (12023): Found entity 1: altsyncram_hf71 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/altsyncram_hf71.tdf Line: 32
+Info (12021): Found 1 design units, including 1 entities, in source file db/decode_j8a.tdf
+    Info (12023): Found entity 1: decode_j8a File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/decode_j8a.tdf Line: 23
+Info (12021): Found 1 design units, including 1 entities, in source file db/mux_5nb.tdf
+    Info (12023): Found entity 1: mux_5nb File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/mux_5nb.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "tft_pic:tft_pic_inst|landscape:picture|altsyncram:lo_rtl_0"
+Info (12133): Instantiated megafunction "tft_pic:tft_pic_inst|landscape:picture|altsyncram:lo_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "ROM"
+    Info (12134): Parameter "WIDTH_A" = "4"
+    Info (12134): Parameter "WIDTHAD_A" = "16"
+    Info (12134): Parameter "NUMWORDS_A" = "40800"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "INIT_FILE" = "db/tft_char.ram0_landscape_a85fedca.hdl.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_7g71.tdf
+    Info (12023): Found entity 1: altsyncram_7g71 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/altsyncram_7g71.tdf Line: 32
+Info (12021): Found 1 design units, including 1 entities, in source file db/decode_h8a.tdf
+    Info (12023): Found entity 1: decode_h8a File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/decode_h8a.tdf Line: 23
+Info (12021): Found 1 design units, including 1 entities, in source file db/mux_4nb.tdf
+    Info (12023): Found entity 1: mux_4nb File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/mux_4nb.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "tft_pic:tft_pic_inst|landscape:picture|altsyncram:hi_rtl_0"
+Info (12133): Instantiated megafunction "tft_pic:tft_pic_inst|landscape:picture|altsyncram:hi_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "ROM"
+    Info (12134): Parameter "WIDTH_A" = "2"
+    Info (12134): Parameter "WIDTHAD_A" = "16"
+    Info (12134): Parameter "NUMWORDS_A" = "40800"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "INIT_FILE" = "db/tft_char.ram1_landscape_a85fedca.hdl.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_6g71.tdf
+    Info (12023): Found entity 1: altsyncram_6g71 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/altsyncram_6g71.tdf Line: 32
+Info (12021): Found 1 design units, including 1 entities, in source file db/mux_2nb.tdf
+    Info (12023): Found entity 1: mux_2nb File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/mux_2nb.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "tft_pic:tft_pic_inst|lpm_divide:Mod0" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_pic.v Line: 192
+Info (12133): Instantiated megafunction "tft_pic:tft_pic_inst|lpm_divide:Mod0" with the following parameter: File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_pic.v Line: 192
+    Info (12134): Parameter "LPM_WIDTHN" = "8"
+    Info (12134): Parameter "LPM_WIDTHD" = "3"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_l9m.tdf
+    Info (12023): Found entity 1: lpm_divide_l9m File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/lpm_divide_l9m.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_akh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_akh File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/sign_div_unsign_akh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_84f.tdf
+    Info (12023): Found entity 1: alt_u_div_84f File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/alt_u_div_84f.tdf Line: 27
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_7pc.tdf
+    Info (12023): Found entity 1: add_sub_7pc File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/add_sub_7pc.tdf Line: 23
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_8pc.tdf
+    Info (12023): Found entity 1: add_sub_8pc File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/add_sub_8pc.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "wall_clock:clock_inst|lpm_divide:Mod0" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/wall_clock.v Line: 138
+Info (12133): Instantiated megafunction "wall_clock:clock_inst|lpm_divide:Mod0" with the following parameter: File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/wall_clock.v Line: 138
+    Info (12134): Parameter "LPM_WIDTHN" = "8"
+    Info (12134): Parameter "LPM_WIDTHD" = "3"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12130): Elaborated megafunction instantiation "tft_pic:tft_pic_inst|clock_font:font|lpm_mult:Mult0" File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/clock_font.v Line: 15
+Info (12133): Instantiated megafunction "tft_pic:tft_pic_inst|clock_font:font|lpm_mult:Mult0" with the following parameter: File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/clock_font.v Line: 15
+    Info (12134): Parameter "LPM_WIDTHA" = "6"
+    Info (12134): Parameter "LPM_WIDTHB" = "6"
+    Info (12134): Parameter "LPM_WIDTHP" = "12"
+    Info (12134): Parameter "LPM_WIDTHR" = "12"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "YES"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12131): Elaborated megafunction instantiation "tft_pic:tft_pic_inst|clock_font:font|lpm_mult:Mult0|multcore:mult_core", which is child of megafunction instantiation "tft_pic:tft_pic_inst|clock_font:font|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/lpm_mult.tdf Line: 309
+Info (12131): Elaborated megafunction instantiation "tft_pic:tft_pic_inst|clock_font:font|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder", which is child of megafunction instantiation "tft_pic:tft_pic_inst|clock_font:font|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/multcore.tdf Line: 229
+Info (12131): Elaborated megafunction instantiation "tft_pic:tft_pic_inst|clock_font:font|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]", which is child of megafunction instantiation "tft_pic:tft_pic_inst|clock_font:font|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/mpar_add.tdf Line: 78
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_jgh.tdf
+    Info (12023): Found entity 1: add_sub_jgh File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/add_sub_jgh.tdf Line: 23
+Info (12131): Elaborated megafunction instantiation "tft_pic:tft_pic_inst|clock_font:font|lpm_mult:Mult0|altshift:external_latency_ffs", which is child of megafunction instantiation "tft_pic:tft_pic_inst|clock_font:font|lpm_mult:Mult0" File: d:/quartus/quartus/libraries/megafunctions/lpm_mult.tdf Line: 352
+Warning (12241): 1 hierarchies have connectivity warnings - see the Connectivity Checks report folder
+Info (13000): Registers with preset signals will power-up high File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_pic.v Line: 216
+Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
+Info (286031): Timing-Driven Synthesis is running on partition "Top"
+Info (17049): 7 registers lost all their fanouts during netlist optimizations.
+Info (144001): Generated suppressed messages file C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/output_files/tft_char.map.smsg
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 1 node(s), including 0 DDIO, 1 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 5029 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 9 input pins
+    Info (21059): Implemented 25 output pins
+    Info (21060): Implemented 3 bidirectional pins
+    Info (21061): Implemented 4946 logic cells
+    Info (21064): Implemented 44 RAM segments
+    Info (21065): Implemented 1 PLLs
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 14 warnings
+    Info: Peak virtual memory: 5013 megabytes
+    Info: Processing ended: Wed Dec 16 17:15:29 2026
+    Info: Elapsed time: 00:00:27
+    Info: Total CPU time (on all processors): 00:00:35
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Wed Dec 16 17:15:30 2026
+Info: Command: quartus_fit --read_settings_files=off --write_settings_files=off tft_char -c tft_char
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = tft_char
+Info: Revision = tft_char
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
+Info (119006): Selected device EP4CE10F17C8 for design "tft_char"
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Info (15535): Implemented PLL "clk_gen:clk_gen_inst|altpll:altpll_component|clk_gen_altpll:auto_generated|pll1" as Cyclone IV E PLL type File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/clk_gen_altpll.v Line: 51
+    Info (15099): Implementing clock multiplication of 9, clock division of 50, and phase shift of 0 degrees (0 ps) for clk_gen:clk_gen_inst|altpll:altpll_component|clk_gen_altpll:auto_generated|wire_pll1_clk[0] port File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/clk_gen_altpll.v Line: 51
+Info (171003): Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
+Warning (292013): Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature.
+Info (176444): Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
+    Info (176445): Device EP4CE6F17C8 is compatible
+    Info (176445): Device EP4CE15F17C8 is compatible
+    Info (176445): Device EP4CE22F17C8 is compatible
+Info (169124): Fitter converted 5 user pins into dedicated programming pins
+    Info (169125): Pin ~ALTERA_ASDO_DATA1~ is reserved at location C1
+    Info (169125): Pin ~ALTERA_FLASH_nCE_nCSO~ is reserved at location D2
+    Info (169125): Pin ~ALTERA_DCLK~ is reserved at location H1
+    Info (169125): Pin ~ALTERA_DATA0~ is reserved at location H2
+    Info (169125): Pin ~ALTERA_nCEO~ is reserved at location F16
+Warning (15714): Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details
+Info (176045): Design uses memory blocks. Violating setup or hold times of memory block address registers for either read or write operations could cause memory contents to be corrupted. Make sure that all memory block address registers meet the setup and hold time requirements.
+Info (332164): Evaluating HDL-embedded SDC commands
+    Info (332165): Entity sld_hub
+        Info (332166): create_clock -name altera_reserved_tck [get_ports {altera_reserved_tck}] -period 10MHz   
+        Info (332166): set_clock_groups -asynchronous -group {altera_reserved_tck}
+Info (332104): Reading SDC File: 'tft_char.sdc'
+Info (332110): Deriving PLL clocks
+    Info (332110): create_generated_clock -source {clk_gen_inst|altpll_component|auto_generated|pll1|inclk[0]} -divide_by 50 -multiply_by 9 -duty_cycle 50.00 -name {clk_gen_inst|altpll_component|auto_generated|pll1|clk[0]} {clk_gen_inst|altpll_component|auto_generated|pll1|clk[0]}
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332154): The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.
+Info (332129): Detected timing requirements -- optimizing circuit to achieve only the specified requirements
+Info (332111): Found 3 clocks
+    Info (332111):   Period   Clock Name
+    Info (332111): ======== ============
+    Info (332111):  100.000 altera_reserved_tck
+    Info (332111):  111.111 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0]
+    Info (332111):   20.000      sys_clk
+Info (176353): Automatically promoted node clk_gen:clk_gen_inst|altpll:altpll_component|clk_gen_altpll:auto_generated|wire_pll1_clk[0] (placed in counter C0 of PLL_1) File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/clk_gen_altpll.v Line: 93
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G3
+Info (176353): Automatically promoted node altera_internal_jtag~TCKUTAP 
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
+Info (176353): Automatically promoted node sys_rst_n~input (placed in PIN M15 (CLK6, DIFFCLK_3p)) File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 23
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G9
+    Info (176356): Following destination nodes may be non-global or may not use global or regional clocks
+        Info (176357): Destination node reset_ready~0 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 56
+Info (176353): Automatically promoted node reset_sync[1]  File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 60
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
+    Info (176356): Following destination nodes may be non-global or may not use global or regional clocks
+        Info (176357): Destination node tft_bl~output File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 37
+Info (176353): Automatically promoted node reset_ready~0  File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 56
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
+Info (176233): Starting register packing
+Info (176235): Finished register packing
+    Extra Info (176219): No registers were packed into other blocks
+Warning (15064): PLL "clk_gen:clk_gen_inst|altpll:altpll_component|clk_gen_altpll:auto_generated|pll1" output port clk[0] feeds output pin "tft_clk~output" via non-dedicated routing -- jitter performance depends on switching rate of other design elements. Use PLL dedicated clock outputs to ensure jitter performance File: C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/db/clk_gen_altpll.v Line: 51
+Info (171121): Fitter preparation operations ending: elapsed time is 00:00:01
+Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
+Info (170189): Fitter placement preparation operations beginning
+Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:00
+Info (170191): Fitter placement operations beginning
+Info (170137): Fitter placement was successful
+Info (170192): Fitter placement operations ending: elapsed time is 00:00:01
+Info (170193): Fitter routing operations beginning
+Info (170195): Router estimated average interconnect usage is 12% of the available device resources
+    Info (170196): Router estimated peak interconnect usage is 23% of the available device resources in the region that extends from location X11_Y12 to location X22_Y24
+Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
+    Info (170201): Optimizations that may affect the design's routability were skipped
+    Info (170200): Optimizations that may affect the design's timing were skipped
+Info (170194): Fitter routing operations ending: elapsed time is 00:00:01
+Info (11888): Total time spent on timing analysis during the Fitter is 0.95 seconds.
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:01
+Warning (169177): 9 pins must meet Intel FPGA requirements for 3.3-, 3.0-, and 2.5-V interfaces. For more information, refer to AN 447: Interfacing Cyclone IV E Devices with 3.3/3.0/2.5-V LVTTL/LVCMOS I/O Systems.
+    Info (169178): Pin rtc_sda uses I/O standard 3.3-V LVTTL at N14 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 26
+    Info (169178): Pin ctp_sda uses I/O standard 3.3-V LVTTL at N2 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 28
+    Info (169178): Pin ctp_int uses I/O standard 3.3-V LVTTL at P1 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 28
+    Info (169178): Pin sys_rst_n uses I/O standard 3.3-V LVTTL at M15 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 23
+    Info (169178): Pin sys_clk uses I/O standard 3.3-V LVTTL at E1 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 22
+    Info (169178): Pin key_n[2] uses I/O standard 3.3-V LVTTL at E15 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 24
+    Info (169178): Pin key_n[1] uses I/O standard 3.3-V LVTTL at M1 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 24
+    Info (169178): Pin key_n[3] uses I/O standard 3.3-V LVTTL at E16 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 24
+    Info (169178): Pin key_n[0] uses I/O standard 3.3-V LVTTL at M2 File: C:/Users/12076/Desktop/test/34_tft_char_480x272/rtl/tft_char.v Line: 24
+Info (144001): Generated suppressed messages file C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/output_files/tft_char.fit.smsg
+Info: Quartus Prime Fitter was successful. 0 errors, 5 warnings
+    Info: Peak virtual memory: 6017 megabytes
+    Info: Processing ended: Wed Dec 16 17:15:37 2026
+    Info: Elapsed time: 00:00:07
+    Info: Total CPU time (on all processors): 00:00:11
+Info: *******************************************************************
+Info: Running Quartus Prime Assembler
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Wed Dec 16 17:15:38 2026
+Info: Command: quartus_asm --read_settings_files=off --write_settings_files=off tft_char -c tft_char
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (115031): Writing out detailed assembly data for power analysis
+Info (115030): Assembler is generating device programming files
+Info: Quartus Prime Assembler was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 4753 megabytes
+    Info: Processing ended: Wed Dec 16 17:15:39 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+Info (293026): Skipped module Power Analyzer due to the assignment FLOW_ENABLE_POWER_ANALYZER
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Wed Dec 16 17:15:40 2026
+Info: Command: quartus_sta tft_char -c tft_char
+Info: qsta_default_script.tcl version: #1
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Info (332164): Evaluating HDL-embedded SDC commands
+    Info (332165): Entity sld_hub
+        Info (332166): create_clock -name altera_reserved_tck [get_ports {altera_reserved_tck}] -period 10MHz   
+        Info (332166): set_clock_groups -asynchronous -group {altera_reserved_tck}
+Info (332104): Reading SDC File: 'tft_char.sdc'
+Info (332110): Deriving PLL clocks
+    Info (332110): create_generated_clock -source {clk_gen_inst|altpll_component|auto_generated|pll1|inclk[0]} -divide_by 50 -multiply_by 9 -duty_cycle 50.00 -name {clk_gen_inst|altpll_component|auto_generated|pll1|clk[0]} {clk_gen_inst|altpll_component|auto_generated|pll1|clk[0]}
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1200mV 85C Model
+Info (332146): Worst-case setup slack is 46.674
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    46.674               0.000 altera_reserved_tck 
+    Info (332119):    72.445               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case hold slack is 0.451
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.451               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info (332119):     0.452               0.000 altera_reserved_tck 
+Info (332146): Worst-case recovery slack is 97.373
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    97.373               0.000 altera_reserved_tck 
+    Info (332119):   107.551               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case removal slack is 1.311
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     1.311               0.000 altera_reserved_tck 
+    Info (332119):     2.943               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case minimum pulse width slack is 9.858
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.858               0.000 sys_clk 
+    Info (332119):    49.456               0.000 altera_reserved_tck 
+    Info (332119):    55.273               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Warning (18330): Ignoring Synchronizer Identification setting Off, and using Auto instead.
+Info (332114): Report Metastability: Found 10 synchronizer chains.
+    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+    Info (332114): Number of Synchronizer Chains Found: 10
+    Info (332114): Shortest Synchronizer Chain: 2 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+    Info (332114): Worst Case Available Settling Time: 110.149 ns
+Info: Analyzing Slow 1200mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 47.051
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    47.051               0.000 altera_reserved_tck 
+    Info (332119):    74.798               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case hold slack is 0.400
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.400               0.000 altera_reserved_tck 
+    Info (332119):     0.400               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case recovery slack is 97.520
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    97.520               0.000 altera_reserved_tck 
+    Info (332119):   107.882               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case removal slack is 1.220
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     1.220               0.000 altera_reserved_tck 
+    Info (332119):     2.674               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case minimum pulse width slack is 9.855
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.855               0.000 sys_clk 
+    Info (332119):    49.326               0.000 altera_reserved_tck 
+    Info (332119):    55.271               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Warning (18330): Ignoring Synchronizer Identification setting Off, and using Auto instead.
+Info (332114): Report Metastability: Found 10 synchronizer chains.
+    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+    Info (332114): Number of Synchronizer Chains Found: 10
+    Info (332114): Shortest Synchronizer Chain: 2 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+    Info (332114): Worst Case Available Settling Time: 110.245 ns
+Info: Analyzing Fast 1200mV 0C Model
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 48.926
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    48.926               0.000 altera_reserved_tck 
+    Info (332119):    94.275               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case hold slack is 0.185
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.185               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info (332119):     0.186               0.000 altera_reserved_tck 
+Info (332146): Worst-case recovery slack is 98.797
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    98.797               0.000 altera_reserved_tck 
+    Info (332119):   109.418               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case removal slack is 0.554
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.554               0.000 altera_reserved_tck 
+    Info (332119):     1.311               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Info (332146): Worst-case minimum pulse width slack is 9.423
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.423               0.000 sys_clk 
+    Info (332119):    49.298               0.000 altera_reserved_tck 
+    Info (332119):    55.288               0.000 clk_gen_inst|altpll_component|auto_generated|pll1|clk[0] 
+Warning (18330): Ignoring Synchronizer Identification setting Off, and using Auto instead.
+Info (332114): Report Metastability: Found 10 synchronizer chains.
+    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+    Info (332114): Number of Synchronizer Chains Found: 10
+    Info (332114): Shortest Synchronizer Chain: 2 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+    Info (332114): Worst Case Available Settling Time: 110.689 ns
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 4 warnings
+    Info: Peak virtual memory: 4943 megabytes
+    Info: Processing ended: Wed Dec 16 17:15:43 2026
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:03
+Info: *******************************************************************
+Info: Running Quartus Prime EDA Netlist Writer
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Wed Dec 16 17:15:43 2026
+Info: Command: quartus_eda --read_settings_files=off --write_settings_files=off tft_char -c tft_char
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (204019): Generated file tft_char_8_1200mv_85c_slow.vo in folder "C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/simulation/questa/" for EDA simulation tool
+Info (204019): Generated file tft_char_8_1200mv_0c_slow.vo in folder "C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/simulation/questa/" for EDA simulation tool
+Info (204019): Generated file tft_char_min_1200mv_0c_fast.vo in folder "C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/simulation/questa/" for EDA simulation tool
+Info (204019): Generated file tft_char.vo in folder "C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/simulation/questa/" for EDA simulation tool
+Info (204019): Generated file tft_char_8_1200mv_85c_v_slow.sdo in folder "C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/simulation/questa/" for EDA simulation tool
+Info (204019): Generated file tft_char_8_1200mv_0c_v_slow.sdo in folder "C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/simulation/questa/" for EDA simulation tool
+Info (204019): Generated file tft_char_min_1200mv_0c_v_fast.sdo in folder "C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/simulation/questa/" for EDA simulation tool
+Info (204019): Generated file tft_char_v.sdo in folder "C:/Users/12076/Desktop/test/34_tft_char_480x272/quartus_prj/simulation/questa/" for EDA simulation tool
+Info: Quartus Prime EDA Netlist Writer was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 4771 megabytes
+    Info: Processing ended: Wed Dec 16 17:15:46 2026
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:03
+Info (293000): Quartus Prime Full Compilation was successful. 0 errors, 25 warnings
+Info (23030): Evaluation of Tcl script d:/quartus/quartus/common/tcl/internal/qsh_flow.tcl was successful
+Info: Quartus Prime Shell was successful. 0 errors, 25 warnings
+    Info: Peak virtual memory: 4797 megabytes
+    Info: Processing ended: Wed Dec 16 17:15:47 2026
+    Info: Elapsed time: 00:00:45
+    Info: Total CPU time (on all processors): 00:00:01

@@ -1,0 +1,12 @@
+FAT mirrors agree. Free clusters 3 1316 free LBA 32064 74088 FAT sectors 11
+FSInfo 1 backup boot 6
+FSInfo 1 free count 2046998 hint 2
+Second full readback passed 42025 sectors
+Checked video throughout its extent. Updating FAT mirrors, FSInfo, then root.
+Verified metadata LBA 16032 8 sectors
+Verified metadata LBA 16040 3 sectors
+Verified metadata LBA 32 8 sectors
+Verified metadata LBA 40 3 sectors
+Verified metadata LBA 1 1 sectors
+Verified metadata LBA 32032 1 sectors
+PASS VIDEO.BIN 21516800 bytes 1314 clusters. Both FAT copies and first/middle/last sectors verified.

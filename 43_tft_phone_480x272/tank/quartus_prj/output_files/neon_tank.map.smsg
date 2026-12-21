@@ -1,0 +1,4 @@
+Info (10281): Verilog HDL Declaration information at touch_bus.v(4): object "start" differs only in case from object "START" in the same scope File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/tank/rtl/touch_bus.v Line: 4
+Info (10281): Verilog HDL Declaration information at touch_bus.v(7): object "data" differs only in case from object "DATA" in the same scope File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/tank/rtl/touch_bus.v Line: 7
+Info (10281): Verilog HDL Declaration information at touch_panel.v(11): object "POINT" differs only in case from object "point" in the same scope File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/tank/rtl/touch_panel.v Line: 11
+Info (10281): Verilog HDL Declaration information at touch_panel.v(2): object "MS" differs only in case from object "ms" in the same scope File: C:/Users/12076/Desktop/test/43_tft_phone_480x272/tank/rtl/touch_panel.v Line: 2

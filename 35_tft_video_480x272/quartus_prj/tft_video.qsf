@@ -1,0 +1,30 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE10F17C8
+set_global_assignment -name TOP_LEVEL_ENTITY tft_video
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files_v3
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
+set_global_assignment -name SDC_FILE tft_video.sdc
+set_global_assignment -name QIP_FILE ip_core/clk_gen/clk_gen.qip
+set_global_assignment -name VERILOG_FILE ../rtl/tft_ctrl.v
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/sd_spi.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/fat_video.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/display.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/status_text.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/playback_monitor.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/tft_video.sv
+source pins.tcl
+set_location_assignment PIN_J12 -to sd_clk
+set_location_assignment PIN_J14 -to sd_mosi
+set_location_assignment PIN_J16 -to sd_miso
+set_location_assignment PIN_K12 -to sd_cs_n
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to sd_miso
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to sd_cs_n
+
+set_global_assignment -name LAST_QUARTUS_VERSION "25.1std.0 Lite Edition"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 4
+
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top

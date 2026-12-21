@@ -1,0 +1,16 @@
+Fitter Status : Successful - Mon Dec 21 11:12:59 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : cyber_cannon
+Top-level Entity Name : cyber_cannon
+Family : Cyclone IV E
+Device : EP4CE10F17C8
+Timing Models : Final
+Total logic elements : 6,697 / 10,320 ( 65 % )
+    Total combinational functions : 6,530 / 10,320 ( 63 % )
+    Dedicated logic registers : 1,404 / 10,320 ( 14 % )
+Total registers : 1404
+Total pins : 30 / 180 ( 17 % )
+Total virtual pins : 0
+Total memory bits : 167,936 / 423,936 ( 40 % )
+Embedded Multiplier 9-bit elements : 0 / 46 ( 0 % )
+Total PLLs : 1 / 2 ( 50 % )

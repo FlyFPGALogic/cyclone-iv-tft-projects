@@ -1,0 +1,21 @@
+ quartus_pgm -c "USB-Blaster [USB-1]" -m JTAG -o IPV;phone_epcs16.jic@1
+Info (213045): Using programming cable "USB-Blaster [USB-1]"
+Info (213011): Using programming file phone_epcs16.jic with checksum 0x1AA3D998 for device EP4CE10@1
+Info (209060): Started Programmer operation at Thu Dec 17 10:05:26 2026
+Info (209016): Configuring device index 1
+Info (209017): Device 1 contains JTAG ID code 0x020F10DD
+Info (209007): Configuration succeeded -- 1 device(s) configured
+Info (19845): Start Serial Flash Loader programming
+Info (209018): Device 1 silicon ID is 0x14
+Info (209044): Erasing ASP configuration device(s)
+Info (209023): Programming device(s)
+Info (209021): Performing CRC verification on device(s)
+Info (19845): End Serial Flash Loader programming
+Info (209011): Successfully performed operation(s)
+Info (209061): Ended Programmer operation at Thu Dec 17 10:05:46 2026
+Info: Quartus Prime Programmer was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4468 megabytes
+    Info: Processing ended: Thu Dec 17 10:05:46 2026
+    Info: Elapsed time: 00:00:21
+    Info: Total CPU time (on all processors): 00:00:00
+
