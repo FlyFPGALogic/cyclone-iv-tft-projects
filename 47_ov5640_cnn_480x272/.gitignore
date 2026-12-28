@@ -1,0 +1,6 @@
+.cache/
+quartus_prj/simulation/
+quartus_prj/output_files/*
+!quartus_prj/output_files/digit.sof
+!quartus_prj/output_files/digit.fit.summary
+!quartus_prj/output_files/digit.sta.summary
