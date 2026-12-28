@@ -4,9 +4,17 @@
 
 [Quartus 工程](quartus_prj/digit.qpf) · [直接下载用的 SOF](quartus_prj/output_files/digit.sof) · [资源报告](quartus_prj/output_files/digit.fit.summary) · [时序摘要](quartus_prj/output_files/digit.sta.summary)
 
+## 开发板实拍
+
+OV5640 拍到纸上的手写 **7**。取景框变绿后，TFT 的 DIGIT 区域也显示 **7**。
+
+<a href="doc/board-7.jpg"><img src="doc/board-7.jpg" width="480" alt="野火征途 Pro 实拍，47 号横屏界面成功识别手写数字 7"></a>
+
+## 仿真预览
+
 ![Questa 仿真导出的 480×272 RGB565 画面](doc/tft.png)
 
-图中是仿真生成的带明暗变化的纸面和一张 MNIST 样本。小框版已完成编译、分模块仿真和 JTAG 临时下载，实物识别效果待确认。
+仿真使用一张 MNIST 样本，在模拟纸面上加入明暗变化。
 
 ## 首次上板
 

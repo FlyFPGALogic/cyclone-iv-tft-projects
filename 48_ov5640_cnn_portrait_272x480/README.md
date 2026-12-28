@@ -4,6 +4,14 @@
 
 [Quartus 工程](quartus_prj/portrait.qpf) · [直接下载用的 SOF](quartus_prj/output_files/portrait.sof) · [资源报告](quartus_prj/output_files/portrait.fit.summary) · [时序摘要](quartus_prj/output_files/portrait.sta.summary)
 
+## 开发板实拍
+
+竖屏界面上方的取景框对准手写 **2**，下方显示模型输入和识别结果 **2**。本次识别的置信度为 **99.6%**。
+
+<a href="doc/board-2.jpg"><img src="doc/board-2.jpg" width="480" alt="野火征途 Pro 实拍，48 号竖屏界面识别出手写数字 2，置信度为 99.6%"></a>
+
+## 仿真预览
+
 ![Questa 仿真导出的 272×480 竖屏画面](doc/tft.png)
 
 图中是仿真生成的带明暗变化的纸面和一张 MNIST 样本。竖屏版从 47 号工程独立复制，保留原摄像头方向。将 TFT 排线朝上、板载按键朝下放置。
