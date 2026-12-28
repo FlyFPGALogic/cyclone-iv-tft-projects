@@ -1,6 +1,6 @@
 # 野火征途 Pro · FPGA 触屏实验集
 
-这里收录了 13 个独立的 Quartus 工程。它们共用一块 480×272 TFT 屏，涵盖日历时钟、TF 卡视频播放、触屏桌面、游戏切换、实时动画和 CNN 手写数字识别。
+这里收录了 14 个独立的 Quartus 工程。它们共用一块 480×272 TFT 屏，涵盖日历时钟、TF 卡视频播放、触屏桌面、游戏切换、实时动画和 CNN 手写数字识别。
 
 第一次上板建议从 **[44 彩色水母](44_tft_jellyfish_480x272/README.md)** 开始。只需加载一个 SOF，屏幕就会自动播放动画。确认显示正常后，可以用 **[45 赛博炮塔](45_tft_cyber_cannon_480x272/README.md)** 测试触摸，用 **[35 视频播放器](35_tft_video_480x272/README.md)** 测试读卡。
 
@@ -27,6 +27,7 @@
 | 44 | [彩色水母](44_tft_jellyfish_480x272/README.md) | jellyfish.qpf | FPGA 实时生成动画，无需 TF 卡或电脑推送画面 |
 | 45 | [赛博炮塔](45_tft_cyber_cannon_480x272/README.md) | cyber_cannon.qpf | 触屏拖动炮塔，射击强化门，挑战五波敌人与首领 |
 | 47 | [横屏手写数字识别](47_ov5640_cnn_480x272/README.md) | digit.qpf | OV5640 实时取景，FPGA 运行定点 CNN，显示模型输入和识别结果 |
+| 48 | [竖屏手写数字识别](48_ov5640_cnn_portrait_272x480/README.md) | portrait.qpf | 排线朝上、按键朝下，中文界面显示实时预览、识别结果和置信度 |
 
 ## 准备硬件与工具
 

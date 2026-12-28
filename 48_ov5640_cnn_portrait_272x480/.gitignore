@@ -1,0 +1,6 @@
+.cache/
+quartus_prj/simulation/
+quartus_prj/output_files/*
+!quartus_prj/output_files/portrait.sof
+!quartus_prj/output_files/portrait.fit.summary
+!quartus_prj/output_files/portrait.sta.summary
